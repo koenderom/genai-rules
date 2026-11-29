@@ -99,6 +99,8 @@ before the design is approved").
 24. **No unexplained numbers:** a number that shapes a result is a named constant at the
     top of the file, with where its value comes from; values that depend on each other
     are derived, not set separately.
+    - A margin is a named factor applied to a measured value, and the same factor
+      everywhere, unless a reason for another one is written down.
 
 25. **No global or shared mutable state:** a function gets what it needs as parameters and
     returns what it produces; values at module level are constants. State that really has
@@ -136,3 +138,7 @@ before the design is approved").
     problem it solves or the function it improves, and how it relates to other changes.
     As short as it can be while still understood, and never longer than the change
     itself.
+35. **A check is only as strict as the requirement, not more:** conditions in the code
+    and assertions in the tests accept everything the requirement allows. For example,
+    a step due at 7:00 checks "7:00 or later, and not done yet today", not "exactly
+    7:00", so a late or delayed start still does it.

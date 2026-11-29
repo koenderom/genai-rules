@@ -69,6 +69,15 @@ goes through seven stages, in this order; each stage has its own skill:
     (linters, type checkers, tests, scanners), run automatically; reasoning covers only
     the rules no tool checks yet. A rule found broken is fixed before the task is
     reported as done.
+    - The check covers the assistant's own working rules too (its memory, its
+      instructions), read again before the final message, not only the project's rules.
+14. **Edits are made with tools that check their result:** a replacement that changes
+    exactly the text meant, found exactly once, and fails otherwise; a file written as
+    given, without the shell reinterpreting characters such as backslashes.
+15. **After every action outside the working copy, check its end state:** a push, a
+    merge, a deployment or a message sent did what was meant. For example: the merged
+    commit is the branch's last; a pull request reports a known mergeable state before
+    it's merged ("unknown" is not a conflict).
 
 ## The stage skills
 
