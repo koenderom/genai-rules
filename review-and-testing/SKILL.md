@@ -47,6 +47,11 @@ How every change is checked before it counts as done.
     requests that each stand on their own.
 11. **The title says in plain words what changes,** and "merge after ..." when it depends
     on another pull request.
+    - Understood by a reader who doesn't know the project's planning: no ticket or
+      backlog numbers, no group or part labels ("Group 5, part 2"). Those go in the
+      description.
+    - One subject, as for a commit (implementation rule 31): a title that needs "and"
+      to cover the change points at a pull request to split.
 12. **The description gives the reviewer what the code can't:** why the change is made;
     what changed; every removal, with its reason; the measured effect; how each
     requirement is verified; and what wasn't verified.
