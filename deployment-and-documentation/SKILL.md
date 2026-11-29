@@ -11,6 +11,10 @@ How changes are published, and how the project explains itself.
 
 1. **The main branch always works.** A change that depends on another one is merged
    after it.
+   - Parts deployed separately stay compatible while a change goes through, published
+     or not: code and its configuration, code and the packages a machine has installed.
+     The old form keeps working until both sides are updated, and every machine's update
+     step installs the dependencies along with the code.
 2. **Outside the pull-request flow, nothing is committed or pushed without the owner's
    approval each time.**
 3. **Nothing user-specific is published:** user-specific configuration and notes live in

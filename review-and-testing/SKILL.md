@@ -41,7 +41,8 @@ How every change is checked before it counts as done.
 ### The pull request
 
 9. **Always against the main branch:** no pull request built on top of another, no
-   pair that undoes and redoes the same change.
+   pair that undoes and redoes the same change. An automated check fails any pull
+   request whose base isn't the main branch (rule 25).
 10. **Small enough to review in one sitting;** a larger change is split into pull
     requests that each stand on their own.
 11. **The title says in plain words what changes,** and "merge after ..." when it depends
