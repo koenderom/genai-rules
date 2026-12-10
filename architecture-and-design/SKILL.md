@@ -92,8 +92,8 @@ proposal.
 13. **Store each fact once (database normalization):** no copy of the same data in a second
     place, such as table columns next to a JSON copy of the same record, or a full copy of
     a record for each result computed from it.
-    - Point to the original instead: e.g. a score row holding the posting's key, the
-      scenario and the score.
+    - Point to the original instead: e.g. a result row holding the source record's key,
+      the variant and the value.
     - Copies drift apart: a repair fixes one and not the other.
     - A copy only for a measured reason (speed), stated where it's made.
 14. **Composition over inheritance:** build behaviour by combining small objects, not by
