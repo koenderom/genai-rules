@@ -129,8 +129,9 @@ before the design is approved").
 31. **One subject per change, in small steps.** Unrelated changes go in separate
     commits, so each is reviewed on its own. A change that needs another one merged first
     says so in its title ("merge after ...").
-32. **Code and its tests are written together.** Untested code doesn't exist: it gets
-    tested (code that talks to an outside system: at least one real run) or removed.
+32. **Tests first, then the code that passes them** (testing rule 24). Untested code
+    doesn't exist: it gets tested (code that talks to an outside system: at least one real
+    run) or removed.
     Unused code doesn't exist either: a new function is called in the same change.
 33. **One-off work isn't kept:** a data migration or repair runs once, as a script outside
     the repository; its code and tests don't stay.
