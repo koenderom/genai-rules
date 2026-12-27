@@ -42,7 +42,7 @@ How every change is checked before it counts as done.
 
 9. **Always against the main branch:** no pull request built on top of another, no
    pair that undoes and redoes the same change. An automated check fails any pull
-   request whose base isn't the main branch (rule 25).
+   request whose base isn't the main branch (rule 26).
 10. **Small enough to review in one sitting;** a larger change is split into pull
     requests that each stand on their own.
 11. **The title says in plain words what changes,** and "merge after ..." when it depends
@@ -98,11 +98,15 @@ How every change is checked before it counts as done.
       kind of data as the program in use, so a pass means the real run works too.
 23. **A bug gets a failing test first:** reproduce it in a test that fails, then fix the
     code until the test passes. The test stays, so the same bug is found only once.
-24. **Test coverage is measured, and as high as possible:** how much of the code the
+24. **Tests come first, and a test is never changed to make it pass:** tests are written
+    from the requirements and reviewed before the code, and the code is written until they
+    pass. A test changes only for a clear mistake in the test itself, confirmed as such;
+    the change says what the mistake was.
+25. **Test coverage is measured, and as high as possible:** how much of the code the
     tests run, and, where the program can run on real data, how much a real run runs.
     Code that neither runs is signalled; what to do with it is the authors' call.
-25. **Every check runs automatically on every change, and gives the same result every
+26. **Every check runs automatically on every change, and gives the same result every
     time:** tests, linters and type checks run on every push (continuous integration), on
     each supported version of the language. Dependencies are pinned, so any run can be
     reproduced; no step depends on a manual procedure.
-26. **Done means implemented, tested, reviewed and documented.**
+27. **Done means implemented, tested, reviewed and documented.**

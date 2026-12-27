@@ -19,3 +19,14 @@ are installed per project in `.claude/skills/<name>/SKILL.md`, or for all projec
 | pr-test-analyzer | Checks whether the tests cover the required behaviour | changes with tests | Anthropic's pr-review-toolkit |
 | code-simplifier | Proposes simpler versions of changed code | after a change works | Anthropic's pr-review-toolkit |
 | /code-review, /simplify, /security-review | Built-in reviews: bugs, simplification, security | own review; security for code that handles input from outside | built into Claude Code |
+
+## To consider
+
+Not in use yet; each is tried on real work before it joins the table above.
+
+| Skill | What it does | To check | Source |
+|---|---|---|---|
+| humanizer | Rewrites text to remove the signs of AI writing (vocabulary, sentence shape, list rhythm, structure) | texts for other readers: messages, PR descriptions, CV and letters | [blader/humanizer](https://github.com/blader/humanizer) |
+| i-have-adhd | Makes every reply action-first and numbered, without preamble | overlap with the answer style already asked for | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) |
+| claude-mem | Records each session's tool use and brings compressed summaries into the next session | overlap with Claude Code's own memory; what it stores (locally, in `~/.claude-mem`) | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) |
+| skill-creator | Creates and improves skills, with test runs to measure them | turning the rule files into skills that are measured | Anthropic ([anthropics/skills](https://github.com/anthropics/skills)) |
