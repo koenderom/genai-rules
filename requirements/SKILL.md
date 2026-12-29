@@ -39,3 +39,4 @@ What has to be built, agreed before anything else starts.
    project belong in the rules repository instead.
 11. **How the project uses the rules repository is decided here:** a submodule in the
     project, one copy for all of the owner's projects, or an assistant's plugin.
+    Why: it is a non-functional requirement of the project's way of working.

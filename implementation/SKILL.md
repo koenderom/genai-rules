@@ -79,6 +79,7 @@ before the design is approved").
 19. **Functions with a similar role have the same signature:** same parameters, same
     order; but never parameters a function doesn't use (interface segregation wins,
     see the design rules).
+    Why: consistency makes functions easy to use and to understand.
 20. **One level of abstraction per function:** its lines are all at the same level, so a
     top-level function reads like a summary, and the details sit in the functions it
     calls.
@@ -94,8 +95,10 @@ before the design is approved").
       on its own stays inline.
 22. **A helper used in one place sits next to that place,** or as close to it as the
     language allows.
+    Why: locality: what belongs together is read together.
 23. **Normalize once, at the edge, and keep only the normalized form** (clean or
     lowercase the input where it's read, not at every use).
+    Why: locality and separation of concerns: the rest of the code deals with one form only.
 24. **No hard-coding, no unexplained values:** every value that could change, or that
     shapes a result (a number, a word list, a path, a limit), is recognisable as such:
     a named constant at the top of the file (or the language's equivalent: a `#define`,
@@ -116,6 +119,7 @@ before the design is approved").
     JSON or CSV for data. Never a platform's default (a system's encoding, locale or date
     format): it differs from machine to machine. Another format only where the receiver
     requires it.
+    Why: consistency, and a reader or tool knows at once what the output is.
 
 ## Errors
 
@@ -139,6 +143,7 @@ before the design is approved").
     Unused code doesn't exist either: a new function is called in the same change.
 33. **One-off work isn't kept:** a data migration or repair runs once, as a script outside
     the repository; its code and tests don't stay.
+    Why: a kept one-off script clutters the repository and misleads later readers.
 34. **A commit message says only what the code doesn't:** why the change was made, the
     problem it solves or the function it improves, and how it relates to other changes.
     As short as it can be while still understood, and never longer than the change

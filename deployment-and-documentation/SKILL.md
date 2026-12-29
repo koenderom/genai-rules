@@ -37,10 +37,13 @@ How changes are published, and how the project explains itself.
 8. **Bullets over prose, short lines,** and the writing rules of `ai_chat_rules.md`.
 9. **No dates or names on rules.** The one exception: a measured number keeps the date it
    was measured on, next to it.
+   Why: version control already records who changed what and when.
 10. **Instructions that were never tried are marked as such** (an untested platform, an
    unused feature).
 11. **A rule for one assistant's way of working stays out of the project's documents,**
     which every contributor reads.
+    Why: separation of concerns: the project's documents serve every contributor, whatever
+    assistant they use.
 12. **No detail that an update makes obsolete:** no count of files, options, sources or
     other things that change ("the four configuration files"), and no list that repeats
     what the code or a directory already shows. Name the thing, or link to where it's

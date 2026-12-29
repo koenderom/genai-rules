@@ -80,9 +80,11 @@ proposal.
      data.
 9. **Organize by subject, not by processing stage:** everything about one subject (its
    checks, its calculation) sits together.
+   Why: a human reader finds and understands one subject in one place.
 10. **Keep structure; don't flatten it:** pass the whole object, not a string glued
    together from its parts. A decision that may grow smarter later is a function of its
    own, taking the whole object.
+    Why: the structure itself explains how the parts relate.
 11. **Specifics live in configuration, not in the code:** personal values, preferences
    and thresholds are configured, in files that may be kept private; the code stays
    general. Examples and tests use invented data.
@@ -114,6 +116,7 @@ proposal.
     into precise types once, where it enters; inside, a value that exists is valid: a
     status as one of its few allowed values (an enumeration), not any text; an email
     address as its own type, not a string checked again at every use.
+    Why: robustness: a state that can't be made can't cause a bug.
 18. **Robustness principle (Postel's law):** be liberal in what you accept from websites,
     feeds, files and users, conservative in what you produce. Tolerated bad input is
     logged, never silently fixed or dropped. What the software produces follows the most

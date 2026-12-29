@@ -49,6 +49,7 @@ goes through seven stages, in this order; each stage has its own skill:
    The same goes for skills: one that carries over to other projects by its nature lives
    here, even while only one project uses it; one tied to a single project lives in that
    project.
+   Why: separation of concerns, and a small rule set costs fewer tokens to load.
 8. **One language per project, used consistently in every stage:** requirements, code,
    documents, commit messages and pull requests.
 9. **Keep the working context small, to save tokens:** compress it regularly, or start a
@@ -77,6 +78,7 @@ goes through seven stages, in this order; each stage has its own skill:
     consistent.
 11. **Minimal diff:** a change touches only what it needs to, unless another rule asks for
     more: rule 5, or the boy-scout rule (maintenance rules).
+    Why: a small change is easier to review and to understand.
 12. **Don't repeat yourself:** every piece of knowledge has one place where it's
     stated, and every other place refers to it. In code, an operation is one function
     (implementation rules); in configuration, a value is set once; in documents, each
@@ -146,6 +148,6 @@ goes through seven stages, in this order; each stage has its own skill:
 ## Still to discuss
 
 - Rules from published guidelines and agent-instruction practice, still to select.
-- A reason ("Why:") for every rule whose reason isn't stated and isn't obvious, as the
-  rules added on 2026-12-29 have it; the list of such rules is in the pull request that
-  added those.
+- A reason ("Why:") for two rules whose reason isn't clear yet: way of working rule 15
+  (check the end state after an action outside the working copy) and design rule 16
+  (functional core, imperative shell).

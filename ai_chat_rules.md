@@ -76,3 +76,4 @@ Simplified Technical English (ASD-STE100); the rules below are its core.
 16. **Minimal markup and punctuation:** in a chat, as little markup as possible: no bold,
     no italic, no em dashes (—). A colon, a comma, parentheses or a new sentence replaces
     an em dash. Markdown files may use Markdown's usual formatting, as these rules do.
+    Why: plain text copies cleanly into other places (mail, documents, chats).

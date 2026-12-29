@@ -18,6 +18,7 @@ What gets done in which order, what was decided along the way, and what was lear
    that stands on its own, so it's easy to review.
 5. **A check-in with the owner every three to five finished items:** a quick confirmation
    or a reordering.
+   Why: the work can't wander off far before the owner can correct it.
 6. **Three records, each with one job:** the backlog (what is still to do), a status
    record (what is done; a finished item moves there), and a decision log (the questions
    asked and the answers given).
