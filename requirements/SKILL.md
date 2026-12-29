@@ -8,7 +8,10 @@ description: Rules for the requirements stage. Use before building anything new:
 What has to be built, agreed before anything else starts.
 
 1. **Elaborate the requirements until no misinterpretation is possible and every unclear
-   point is cleared.** Write each requirement down, including what is out of scope.
+   point is cleared.** Write each requirement down, including what is out of scope, in
+   one requirements document in the project, from its start, kept current as the
+   requirements change. Why: requirements spread over conversations, notes and
+   designs can't be reviewed as a whole, and are lost or contradict each other.
 2. **Anything that can be read more than one way is asked, never guessed:** the assistant
    names the readings it sees and asks which one is meant.
 3. **Ask questions until finished.** Interview, challenge and brainstorm first, one topic

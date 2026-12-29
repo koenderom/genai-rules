@@ -110,3 +110,7 @@ How every change is checked before it counts as done.
     each supported version of the language. Dependencies are pinned, so any run can be
     reproduced; no step depends on a manual procedure.
 27. **Done means implemented, tested, reviewed and documented.**
+28. **The first use is a regression test:** the minimal setup a new user starts with (the
+    example configuration, one run) is a test that runs with every change. Why: the
+    first use is the one most easily broken by changes made for advanced use, and the
+    one that decides whether a new user stays (requirements rule 8).

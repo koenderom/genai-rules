@@ -45,3 +45,8 @@ How changes are published, and how the project explains itself.
     other things that change ("the four configuration files"), and no list that repeats
     what the code or a directory already shows. Name the thing, or link to where it's
     kept.
+14. **Getting started makes the first run as frictionless as possible,** and holds the
+    prerequisites: what the first run by hand needs, then each optional addition with
+    what it adds. Trivial things are left out; a minimum version gives its reason.
+    Why: every extra step before the first result loses users, and a prerequisite that
+    is missing or unclear stops the first run.

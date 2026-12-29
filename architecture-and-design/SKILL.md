@@ -44,7 +44,10 @@ proposal.
    - Abstract a recurring structure once it has appeared three times, not at the first
      repetition. A verbatim copy of code is removed at once (implementation rule on
      duplicated code).
-   - Make it right and clear first; make it fast only where measurements show the need.
+   - Functionality first, optimisation later: the base layer works, simply, before any
+     optimisation (speed, efficiency, cost, quota use) is added, and an optimisation is
+     added only where measurements show the need. Why: an optimisation on a base that
+     doesn't work yet optimises the wrong thing, and makes the base harder to fix.
    - The fewest elements: once the code passes its tests, says what it's for and has no
      duplication, every other class, function, parameter or layer goes.
 4. **Consistency:** one design approach throughout the project; a variation needs a

@@ -96,9 +96,13 @@ before the design is approved").
     language allows.
 23. **Normalize once, at the edge, and keep only the normalized form** (clean or
     lowercase the input where it's read, not at every use).
-24. **No unexplained numbers:** a number that shapes a result is a named constant at the
-    top of the file, with where its value comes from; values that depend on each other
-    are derived, not set separately.
+24. **No hard-coding, no unexplained values:** every value that could change, or that
+    shapes a result (a number, a word list, a path, a limit), is recognisable as such:
+    a named constant at the top of the file (or the language's equivalent: a `#define`,
+    an enum), with where its value comes from, or a setting in the configuration. A
+    value specific to one user is configuration only, never a default in the code.
+    Values that depend on each other are derived, not set separately. Why: a value
+    buried in the code can't be found, changed or explained, and a copy of it drifts.
     - A margin is a named factor applied to a measured value, and the same factor
       everywhere, unless a reason for another one is written down.
 
