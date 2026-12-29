@@ -1,5 +1,5 @@
 ---
-name: retrospective
+name: retro
 description: Run a retrospective, like a sprint retro, over a whole conversation: find the owner's corrections, additions and feedback, generalise the ones that hold for any project into candidate rules, and propose them as a numbered list for the owner's approval. Use when the owner asks for a retro, or when a plan ends (planning rule 9).
 ---
 

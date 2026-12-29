@@ -12,7 +12,7 @@ goes through seven stages, in this order; each stage has its own skill:
 6. [Deployment and documentation](deployment-and-documentation/SKILL.md)
 7. [Maintenance](maintenance/SKILL.md)
 
-At the end of a plan, or when the owner asks: a [retrospective](retrospective/SKILL.md).
+At the end of a plan, or when the owner asks: a [retrospective](retro/SKILL.md) (`/retro`).
 
 ## Rules for every stage
 
