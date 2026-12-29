@@ -121,3 +121,6 @@ proposal.
     restarted safely after a failure partway.
 20. **Choosing among many options:** score each against the requirements and against
     the goals and rules here, and propose only the best.
+21. **A design choice that differs from the documented architecture or requirements
+    updates those documents in the same change** (documentation rule 13): the approved
+    proposal names them, and the change that builds it updates them.
