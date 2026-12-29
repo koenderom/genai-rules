@@ -25,7 +25,8 @@ owner:
 - the parts and the responsibility of each;
 - the interfaces between them;
 - where data and configuration live;
-- what changes in existing code;
+- what changes in existing code, and in the documents that describe it (deployment and
+  documentation, rule 13);
 - the alternatives considered.
 
 Code starts once the owner approves. Rework after a review counts too: a remark that
