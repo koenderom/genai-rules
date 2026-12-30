@@ -57,7 +57,8 @@ goes through seven stages, in this order; each stage has its own skill:
 10. **A change matches the style of the file it changes,** so the project stays
     consistent.
 11. **Minimal diff:** a change touches only what it needs to, unless another rule asks for
-    more: rule 5, or the boy-scout rule (maintenance rules).
+    more: a remark about one place is a rule for every place, or the boy-scout rule
+    (maintenance).
 12. **Don't repeat yourself:** every piece of knowledge has one place where it's
     stated, and every other place refers to it. In code, an operation is one function
     (implementation rules); in configuration, a value is set once; in documents, each
@@ -84,8 +85,7 @@ goes through seven stages, in this order; each stage has its own skill:
 - The assistant loads a stage skill when a task belongs to that stage (each skill's
   description says when), or when the user calls the skill by name.
 - This file and `ai_chat_rules.md` are the only ones loaded in every conversation; the
-  stage skills load only when they're needed, which keeps the working context small
-  (rule 9).
+  stage skills load only when they're needed, which keeps the working context small.
 
 ## Using the rules in a project
 

@@ -42,7 +42,7 @@ How every change is checked before it counts as done.
 
 9. **Always against the main branch:** no pull request built on top of another, no
    pair that undoes and redoes the same change. An automated check fails any pull
-   request whose base isn't the main branch (rule 26).
+   request whose base isn't the main branch (testing: every check runs automatically).
 10. **Small enough to review in one sitting;** a larger change is split into pull
     requests that each stand on their own.
 11. **The title says in plain words what changes,** and "merge after ..." when it depends
@@ -74,7 +74,7 @@ How every change is checked before it counts as done.
 
 17. **Check the main branch after every round of merges:** all tests, and a real run.
 18. **Check every pull request, merged ones too, for unanswered comments,** and answer
-    them in their threads (rule 13). Check too that each merged pull request took its
+    them in their threads (review: every comment gets an answer). Check too that each merged pull request took its
     branch's last commit; commits that missed the merge go into a new pull request.
 
 ## Testing
