@@ -124,15 +124,15 @@ before the design is approved").
 
 ## Changes and tests
 
-30. **A known bug is fixed before any new code is written** (planning rule 2): new
-    functions wait until the known bugs are gone.
+30. **A known bug is fixed before any new code is written** (planning: known bugs come
+    first): new functions wait until the known bugs are gone.
 31. **One subject per change, in small steps.** Unrelated changes go in separate
     commits, so each is reviewed on its own. A change that needs another one merged first
     says so in its title ("merge after ...").
-32. **Tests first, then the code that passes them** (testing rule 24). Untested code
-    doesn't exist: it gets tested (code that talks to an outside system: at least one real
-    run) or removed.
-    Unused code doesn't exist either: a new function is called in the same change.
+32. **Tests first, then the code that passes them** (testing: tests come first). Untested
+    code doesn't exist: it gets tested (code that talks to an outside system: at least one real
+    run) or removed. Unused code doesn't exist either: a new function is called in the same
+    change.
 33. **One-off work isn't kept:** a data migration or repair runs once, as a script outside
     the repository; its code and tests don't stay.
 34. **A commit message says only what the code doesn't:** why the change was made, the

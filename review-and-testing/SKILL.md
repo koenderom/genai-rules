@@ -32,8 +32,8 @@ How every change is checked before it counts as done.
      change. The reviewer's attention goes to what tools can't judge.
 6. **Run the review skills on the changed files** ([skills](../claude/skills.md));
    fix each finding, or say in the description why it stays. These rules win where a
-   review skill disagrees: e.g. no line count for functions (implementation rule 20), not
-   clean-code's "ideally 4-6 lines".
+   review skill disagrees: e.g. no line count for functions (implementation: one level
+   of abstraction per function), not clean-code's "ideally 4-6 lines".
 7. **Look for the same problem elsewhere** and fix it in the same way.
 8. **Measure what the change does to the results,** when it affects them: run before
    and after on a representative real data set, and report the difference.
@@ -64,7 +64,8 @@ How every change is checked before it counts as done.
     - **Each question is answered once:** a question in the chat is answered in the
       chat, and the chat report doesn't repeat what the threads already say, so nothing
       needs reading twice to be sure nothing was missed.
-14. **A comment about one place is applied everywhere it applies** (way of working, rule 5).
+14. **A comment about one place is applied everywhere it applies** (way of working: a
+    remark about one place is a rule for every place).
 15. **No rewriting of history under review:** no force-push to a pull request being
     reviewed; bring it up to date by merging the main branch into it.
 16. **Pull requests are referred to by clickable links,** never by bare numbers.
