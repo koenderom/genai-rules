@@ -28,7 +28,7 @@ proposed and added as a project needs them.
    - reviews the tests against the requirements, and the test coverage in each of its
      measures;
    - reviews the test results;
-   - decides which kinds of review each change needs (roles 5 and 6);
+   - decides which kinds of review each change needs (the reviewers below);
    - checks that every other agent follows the rules that apply to it (requirements,
      the review process, the documentation updates, ...);
    - makes sure the definition of done is met before a task is closed.
