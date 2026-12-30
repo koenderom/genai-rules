@@ -25,6 +25,6 @@ What gets done in which order, what was decided along the way, and what was lear
    item "review the database code" points to the review rules.
 8. **Planning notes that contain personal information stay in a private place,** apart
    from anything published.
-9. **Every plan ends with a retrospective,** run with the [retrospective](../retro/SKILL.md)
-   skill: the user's corrections and feedback, generalised into rules for every
-   project, which the user approves one by one.
+9. **Every task, or group of tasks, ends with a retrospective,** run with the
+   [retrospective](../retro/SKILL.md) skill: the user's corrections and feedback,
+   generalised into rules for every project, which the user approves one by one.
