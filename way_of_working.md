@@ -42,7 +42,7 @@ goes through seven stages, in this order; each stage has its own skill:
    - Always under the owner's control: proposed, never done without telling the owner.
      Consecutive tasks may share context that is still needed.
    - Before a new context starts, the context and the status go into a handoff document
-     (chat rule 17, a handoff document before a new conversation).
+     (chat rules: a handoff document before a new conversation).
    - **Why it matters most:** every step re-reads the whole conversation, so the cost
      grows with its length. Measured on one long session: nearly all tokens were the
      conversation read again from the cache.

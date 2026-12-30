@@ -27,16 +27,16 @@ How a problem goes from a symptom to a fix. The steps are done in this order.
    because of that cause, not for another reason.
    - **The test that failed first stays as it was:** it may catch other problems too. For
      the search, refine a copy.
-   - From here on, neither test is changed (review and testing rule 24, a test is never
+   - From here on, neither test is changed (review and testing: a test is never
      changed to make it pass).
 7. **Fix the root cause, not the symptom,** until both tests pass. Then run all tests.
 8. **After three failed fixes, stop and question the design:** the problem is probably in
-   the structure, not in one place. Tell the owner what was tried and what each attempt
+   the structure, not in one place. Tell the user what was tried and what each attempt
    showed, and go back to architecture and design.
-9. **When the cause lies outside the code** (another system, the network, timing):
+9. **When the cause lies outside the code** (another system, the network, timing, ...):
    - inform the user: what was checked, what was ruled out, and what remains uncertain;
    - record it where the next person looks;
-   - propose how the program handles the failure (a retry, a time limit, a clear message),
-     and which logging would show the cause next time.
+   - propose how the program handles the failure (a retry, a time limit, a clear
+     message, ...), and which logging would show the cause next time.
 10. **The commit message names the problem that the fix solves,** and the pull request
-    refers to it (implementation rule 34, what a commit message says).
+    refers to it (implementation: a commit message says only what the code doesn't).
