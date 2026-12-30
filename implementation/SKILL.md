@@ -144,7 +144,8 @@ before the design is approved").
     a step due at 7:00 checks "7:00 or later, and not done yet today", not "exactly
     7:00", so a late or delayed start still does it.
 36. **Each finished step updates its records in the same change, not later:** the
-    documents that describe the part it touches (documentation rule 13), the status
-    record, to which the finished item moves (planning rule 6), and the backlog item.
+    documents that describe the part it touches (documentation: the documents change
+    with the code), the status record, to which the finished item moves (planning: three
+    records, each with one job), and the backlog item.
     A choice made while implementing that differs from the design or the requirements
     updates those documents too. Check each before calling the step done.

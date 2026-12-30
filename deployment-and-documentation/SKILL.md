@@ -47,7 +47,7 @@ How changes are published, and how the project explains itself.
     kept.
 13. **The documents change with the code, in the same change:** every design or
     implementation choice that differs from what the documents say (the architecture,
-    the requirements, the user guide, the example configuration) updates them in the
-    same pull request. Before a change is done, check which existing documents describe
+    the requirements, the user guide, the example configuration, ...) updates them in
+    the same pull request. Before a change is done, check which existing documents describe
     the part it touches. A document that lags behind misleads its reader more than a
     missing one; a full review of all documents later doesn't replace this.
