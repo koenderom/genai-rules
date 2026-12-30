@@ -27,8 +27,8 @@ How a problem goes from a symptom to a fix. The steps are done in this order.
    because of that cause, not for another reason.
    - **The test that failed first stays as it was:** it may catch other problems too. For
      the search, refine a copy.
-   - From here on, neither test is changed (review and testing: a test is never
-     changed to make it pass).
+   - From here on, neither test is changed (review and testing: tests come first,
+     and a test is never changed to make it pass).
 7. **Fix the root cause, not the symptom,** until both tests pass. Then run all tests.
 8. **After three failed fixes, stop and question the design:** the problem is probably in
    the structure, not in one place. Tell the user what was tried and what each attempt

@@ -18,8 +18,8 @@ whole sequence.
 1. **Map the decisions:** which ones the proposal needs, and which depend on others.
 2. **Ask in rounds, one topic per round:** only questions whose earlier decisions are
    settled. A question that depends on an open one waits for a later round.
-3. **Number each question, and give options with a recommendation,** so the user can
-   answer with numbers alone.
+3. **Number each question, letter its options, and recommend one,** so the user can
+   answer with "1.b, 2.c, 3.a": little typing, and still clear.
 4. **Look up facts, ask for decisions:** whatever the files, the tools or the web can
    answer is never asked. Every decision is the user's.
 5. **Challenge the answers too:** name a contradiction, a hidden assumption or a missing
@@ -42,7 +42,7 @@ whole sequence.
    | Advocate | What is the best version of this? | Makes the strongest honest case for it, and names the value that the proposal misses. |
    | Analyst | Does the reasoning hold? | Works from first principles only, without outside sources. |
    | Investigator | What does the evidence say? | Searches for existing solutions, earlier attempts and data, and cites them. |
-   | User | Would I want this? | Speaks as the person who has to use it, maintain it or live with it. |
+   | Customer | Would I want this? | Speaks as the person who has to use it, maintain it or live with it. |
 
 3. **Each critic returns** a position in one line, three to five specific points, and the
    one thing the user must hear. Each point is marked as blocking, to change, or minor.

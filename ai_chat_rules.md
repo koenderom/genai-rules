@@ -55,6 +55,8 @@ propose options for the user to choose from.
 10. **Two or three options, numbered, with a recommendation:** each with its main pros
     and cons in brief. The user can answer with the numbers alone, so steering takes
     little typing. One option leaves no choice; more than three is a menu.
+    - With more than one question: the questions numbered, the options lettered, so the
+      user can answer with "1.b, 2.c".
 11. **Solutions to try, one at a time:** when more than one possible solution exists and
     each takes several steps, the most likely one comes first, in digestible steps tried
     in sequence. The assistant moves to the next solution as soon as the current one is
