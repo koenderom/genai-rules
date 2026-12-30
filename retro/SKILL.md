@@ -7,8 +7,9 @@ description: Run a retrospective, like a sprint retro, over a whole conversation
 
 What a conversation taught about how the user and the assistant work together, turned
 into rules for every future project. Like a sprint retrospective: look back over the
-whole period, then decide together what changes. The result is better rules, not better code.
-The assistant may propose a retrospective; the user decides whether it takes place.
+whole period, then decide together what changes. The result is better rules, not
+better code. The assistant may propose a retrospective; the user decides whether it
+takes place.
 
 ## Steps
 
