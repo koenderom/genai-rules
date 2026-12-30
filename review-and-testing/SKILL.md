@@ -82,8 +82,8 @@ How every change is checked before it counts as done.
       they didn't have the expected effect (an experiment that didn't improve the result
       enough). The pull request then says which commits are left out, and why.
 18. **Check every pull request, merged ones too, for unanswered comments,** and answer
-    them in their threads (rule 13). Why: completeness: no piece of feedback is
-    overlooked.
+    them in their threads ("Every review comment gets an answer in its thread", above).
+    Why: completeness: no piece of feedback is overlooked.
 
 ## Testing
 
