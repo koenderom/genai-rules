@@ -13,7 +13,7 @@ How the code stays healthy as it changes.
    comment, a dead constant or a warning left in place makes the next one look normal.
 3. **New features and bug fixes don't increase complexity, unless it clearly adds value.**
    When one would, go back to architecture and design first, and refactor where needed,
-   after the owner's approval. Why: simplicity (way of working rule 16).
+   after the user's approval. Why: simplicity (way of working: less is more).
 4. **Once published, stay backwards compatible:** interfaces, configuration files and
    stored data keep their format unless a change truly needs another. Extending is fine;
    a setting that's missing gets a sensible default, so an existing configuration keeps

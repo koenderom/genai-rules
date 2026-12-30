@@ -11,9 +11,9 @@ How every change is checked before it counts as done.
 
 ### Who reviews
 
-1. **Every change goes through a pull request that the owner reviews line by line.** The
-   assistant never approves or merges; the owner's merge is the approval.
-   - Exception, if the owner agrees: planning and status notes in a private repository
+1. **Every change goes through a pull request that the user reviews line by line.** The
+   assistant never approves or merges; the user's merge is the approval.
+   - Exception, if the user agrees: planning and status notes in a private repository
      go straight to the main branch. Anything that changes the software's behaviour,
      configuration included, still goes through a pull request.
 
@@ -32,8 +32,8 @@ How every change is checked before it counts as done.
      change. The reviewer's attention goes to what tools can't judge.
 6. **Run the review skills on the changed files** ([skills](../claude/skills.md));
    fix each finding, or say in the description why it stays. These rules win where a
-   review skill disagrees: e.g. no line count for functions (implementation rule 20), not
-   clean-code's "ideally 4-6 lines".
+   review skill disagrees: e.g. no line count for functions (implementation: one level
+   of abstraction per function), not clean-code's "ideally 4-6 lines".
 7. **Look for the same problem elsewhere** and fix it in the same way.
 8. **Measure what the change does to the results,** when it affects them: run before
    and after on a representative real data set, and report the difference.
@@ -57,7 +57,7 @@ How every change is checked before it counts as done.
 
 13. **Every review comment gets an answer in its thread, starting with what happens to
     it:** for example, code updated (with a link to the commit or pull request), noted in
-    the backlog (with the item), proposed and waiting for the owner's choice, rejected
+    the backlog (with the item), proposed and waiting for the user's choice, rejected
     (with the reason), or only an explanation, with nothing to change. The reviewer knows
     without asking whether something is done now, kept for later, or not at all. Comments
     are fetched again right before answering. When replies in the threads aren't
@@ -66,7 +66,8 @@ How every change is checked before it counts as done.
     - **Each question is answered once:** a question in the chat is answered in the
       chat, and the chat report doesn't repeat what the threads already say, so nothing
       needs reading twice to be sure nothing was missed.
-14. **A comment about one place is applied everywhere it applies** (way of working, rule 5).
+14. **A comment about one place is applied everywhere it applies** (way of working: a
+    remark about one place is a rule for every place).
 15. **No rewriting of history under review:** no force-push to a pull request being
     reviewed; bring it up to date by merging the main branch into it.
     Why: the history of a review stays reproducible and understandable.
@@ -75,15 +76,14 @@ How every change is checked before it counts as done.
 ### After the merge
 
 17. **A merged pull request took its branch's last commit,** checked after every round
-    of merges. Why: a commit pushed while the owner merges misses the merge without any
-    error.
+    of merges. Why: a commit pushed while the user merges misses the merge without any
+    error. Commits that missed the merge go into a new pull request.
     - The one exception is deliberate: the last commits of a branch are left out because
       they didn't have the expected effect (an experiment that didn't improve the result
       enough). The pull request then says which commits are left out, and why.
 18. **Check every pull request, merged ones too, for unanswered comments,** and answer
-    them in their threads (rule 13). Check too that each merged pull request took its
-    branch's last commit; commits that missed the merge go into a new pull request.
-    Why: completeness: no piece of feedback is overlooked.
+    them in their threads (rule 13). Why: completeness: no piece of feedback is
+    overlooked.
 
 ## Testing
 
@@ -134,4 +134,4 @@ How every change is checked before it counts as done.
 29. **The first use is a regression test:** the minimal setup a new user starts with (the
     example configuration, one run) is a test that runs with every change. Why: the
     first use is the one most easily broken by changes made for advanced use, and the
-    one that decides whether a new user stays (requirements rule 8).
+    one that decides whether a new user stays (requirements: the first use takes little effort).

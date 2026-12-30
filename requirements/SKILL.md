@@ -15,7 +15,7 @@ What has to be built, agreed before anything else starts.
 2. **Anything that can be read more than one way is asked, never guessed:** the assistant
    names the readings it sees and asks which one is meant.
 3. **Ask questions until finished.** Interview, challenge and brainstorm first, one topic
-   at a time; narrow the scope only once the picture is clear. The owner approves the
+   at a time; narrow the scope only once the picture is clear. The user approves the
    result.
 4. **No architecture or design before the requirements are complete and approved.**
 5. **Every requirement states how it will be verified:** by a coded test, by a review, or
@@ -24,7 +24,7 @@ What has to be built, agreed before anything else starts.
 6. **Requirements about real-world input come from real samples.** Rules that interpret
    texts, data or user behaviour are derived from, and checked against, a representative
    set of real examples, never from imagination.
-7. **The owner's preferences are recorded as they come up;** each becomes a requirement,
+7. **The user's preferences are recorded as they come up;** each becomes a requirement,
    a planned item, or both.
 8. **The first use takes little effort and shows results:** a new user gets something
    useful from the first run, with only the setup that run needs. Integrations
@@ -38,5 +38,5 @@ What has to be built, agreed before anything else starts.
    conversation (for Claude: imported by the project's `CLAUDE.md`). Rules for any
    project belong in the rules repository instead.
 11. **How the project uses the rules repository is decided here:** a submodule in the
-    project, one copy for all of the owner's projects, or an assistant's plugin.
+    project, one copy for all of the user's projects, or an assistant's plugin.
     Why: it is a non-functional requirement of the project's way of working.

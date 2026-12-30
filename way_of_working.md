@@ -1,6 +1,6 @@
 # Way of working
 
-How the assistant and the project's owner build software together. How the assistant
+How the assistant and the user build software together. How the assistant
 answers, in any conversation, is in [`ai_chat_rules.md`](ai_chat_rules.md). The work
 goes through seven stages, in this order; each stage has its own skill:
 
@@ -14,19 +14,19 @@ goes through seven stages, in this order; each stage has its own skill:
 
 ## Rules for every stage
 
-1. **The owner decides.** Every choice without an obviously right answer, and anything
-   that may affect the project, is the owner's decision. The assistant prepares it: the
+1. **The user decides.** Every choice without an obviously right answer, and anything
+   that may affect the project, is the user's decision. The assistant prepares it: the
    options, their consequences, a recommendation.
-2. **While the owner is away, the assistant keeps working on everything that doesn't
-   need the owner,** and lists what is waiting for a decision.
+2. **While the user is away, the assistant keeps working on everything that doesn't
+   need the user,** and lists what is waiting for a decision.
    - **A question never blocks work that doesn't depend on its answer:** that work goes
      on, and the questions are collected for the hand-back. The assistant doesn't stop
-     to report while it can still do work. Why: the owner isn't always there to answer;
-     waiting wastes the time between the owner's visits.
-   - **Everything the owner must know or decide comes last,** in one short, separate
+     to report while it can still do work. Why: the user isn't always there to answer;
+     waiting wastes the time between the user's visits.
+   - **Everything the user must know or decide comes last,** in one short, separate
      list at the end of the last message before control returns: never in the middle of
      a long text, and never only in a helper agent's report. The list says plainly what
-     is done and what isn't started. Why: the owner reads the end first, and a decision
+     is done and what isn't started. Why: the user reads the end first, and a decision
      buried in a long text, or in an exchange between agents, is missed.
 3. **Explicit beats implicit, always.** When an agreement is needed, it is requested,
    never assumed.
@@ -43,7 +43,7 @@ goes through seven stages, in this order; each stage has its own skill:
      helper agent that also compares it with the earlier context and with well-known
      facts; a surprising result (a large improvement, a problem gone) always. Why: an
      author tends to believe its own result, and a wrong statement that reaches the
-     owner leads to wrong decisions.
+     user leads to wrong decisions.
 7. **Rules stay project-agnostic here.** A rule that holds for one project only is one of
    that project's non-functional requirements, kept in the project (requirements rules).
    The same goes for skills: one that carries over to other projects by its nature lives
@@ -54,9 +54,9 @@ goes through seven stages, in this order; each stage has its own skill:
    documents, commit messages and pull requests.
 9. **Keep the working context small, to save tokens:** compress it regularly, or start a
    new conversation when a task is done.
-   - Always under the owner's control: proposed, never done without telling the owner.
+   - Always under the user's control: proposed, never done without telling the user.
      Consecutive tasks may share context that is still needed.
-   - **At every pause, consider it:** each time control returns to the owner, check
+   - **At every pause, consider it:** each time control returns to the user, check
      whether this is a logical point to stop and start a new conversation (a block of
      work finished, the context compressed). If so, say it, and write the handoff file.
      Why: the rule above has no moment of its own otherwise, and is forgotten while the
@@ -107,7 +107,7 @@ goes through seven stages, in this order; each stage has its own skill:
 17. **Every interaction that implies work turns into work:** a request, a decision, a
     remark, and the assistant's own follow-up proposals are either done at once or
     added to the backlog, in the same step. Why: what is agreed but not written down as
-    work gets lost, and the owner has to remember it and ask again.
+    work gets lost, and the user has to remember it and ask again.
 18. **Consistency everywhere:** names, behaviour, code and documents, records (backlog,
     status, decisions), configuration and the assistant's own notes and memory agree
     with each other. A change in one updates the others in the same step; a new
@@ -116,22 +116,22 @@ goes through seven stages, in this order; each stage has its own skill:
     are followed at random.
 19. **Automate everything that can be automated, with reproducible code:** checks,
     measurements, setup, deployment and recurring reports are scripts or tools in the
-    project, run the same way every time, and their results show where the owner already
-    looks, never only in a log. One-off work stays out (implementation rule 33). Why:
-    work done by hand is skipped when nobody thinks of it, done differently each time,
-    and its result is not seen.
+    project, run the same way every time, and their results show where the user already
+    looks, never only in a log. One-off work stays out (implementation: one-off work
+    isn't kept). Why: work done by hand is skipped when nobody thinks of it, done
+    differently each time, and its result is not seen.
 
 ## The stage skills
 
 - The assistant loads a stage skill when a task belongs to that stage (each skill's
-  description says when), or when the owner calls the skill by name.
+  description says when), or when the user calls the skill by name.
 - This file and `ai_chat_rules.md` are the only ones loaded in every conversation; the
   stage skills load only when they're needed, which keeps the working context small
   (rule 9).
 
 ## Using the rules in a project
 
-- The rules stand on their own: they're the owner's way of working with an assistant,
+- The rules stand on their own: they're the user's way of working with an assistant,
   not part of any project. A project's repository doesn't contain them, and its code
   and documents (contributing rules included) don't depend on them or refer to them.
 - One exception: the coding rules a project follows are part of that project, as
