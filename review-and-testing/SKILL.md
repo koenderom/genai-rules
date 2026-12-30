@@ -74,27 +74,24 @@ How every change is checked before it counts as done.
 
 ### After the merge
 
-17. **Check the main branch after every round of merges:** all tests, and a real run;
-    and that each merged pull request took its branch's last commit. Why: a commit pushed
-    while the owner merges misses the merge without any error.
-18. **Check every pull request, merged ones too, for unanswered comments,** and answer
+17. **Check every pull request, merged ones too, for unanswered comments,** and answer
     them in their threads (rule 13). Check too that each merged pull request took its
     branch's last commit; commits that missed the merge go into a new pull request.
     Why: completeness: no piece of feedback is overlooked.
 
 ## Testing
 
-19. **Tests are code:** every implementation rule applies to them, with the same rigour.
-20. **Tests check the required behaviour, not the implementation,** so a refactoring
+18. **Tests are code:** every implementation rule applies to them, with the same rigour.
+19. **Tests check the required behaviour, not the implementation,** so a refactoring
     doesn't break them. Only the project's own code is tested: any function taken from a
     mature library is trusted.
-21. **Tests read like documentation:** named after the behaviour they check, with named
+20. **Tests read like documentation:** named after the behaviour they check, with named
     placeholder values, visible steps, and the standard mocking tools instead of
     home-made fakes. Test data looks like the real thing, with invented names, so every
     decision rule gets exercised.
     - That includes the incomplete input the outside world sends (an empty record,
       missing fields, unexpected values): the program handles it without failing.
-22. **Tests are fast, independent, repeatable and self-validating:**
+21. **Tests are fast, independent, repeatable and self-validating:**
     - **fast:** the whole suite runs in seconds, so it runs on every change;
     - **independent:** no test relies on another one's result or order;
     - **repeatable:** the same result every time, anywhere: no network, no real clock, no
@@ -102,19 +99,29 @@ How every change is checked before it counts as done.
     - **self-validating:** each test passes or fails, with nothing to inspect by hand;
     - **close to the real run:** tests and checks use the same entry points, settings and
       kind of data as the program in use, so a pass means the real run works too.
-23. **A bug gets a failing test first:** reproduce it in a test that fails, then fix the
+22. **A bug gets a failing test first:** reproduce it in a test that fails, then fix the
     code until the test passes. The test stays, so the same bug is found only once.
-24. **Tests come first, and a test is never changed to make it pass:** tests are written
+23. **Tests come first, and a test is never changed to make it pass:** tests are written
     from the requirements and reviewed before the code, and the code is written until they
     pass. A test changes only for a clear mistake in the test itself, confirmed as such;
     the change says what the mistake was.
-25. **Test coverage is measured, and as high as possible:** how much of the code the
+24. **Test coverage is measured, and as high as possible:** how much of the code the
     tests run, and, where the program can run on real data, how much a real run runs.
     Code that neither runs is signalled; what to do with it is the authors' call.
-26. **Every check runs automatically on every change, and gives the same result every
-    time:** tests, linters and type checks run on every push (continuous integration), on
-    each supported version of the language. Dependencies are pinned, so any run can be
-    reproduced; no step depends on a manual procedure.
+25. **Testing is automated in three ways, and gives the same result every time:**
+    - run by a script: one command runs every test and check (tests, linters, type
+      checks), on each supported version of the language, with pinned dependencies, so
+      any run can be reproduced; no step depends on a manual procedure;
+    - triggered automatically: on every push (continuous integration), and on a regular
+      schedule, so a change outside the code (a site, a service, a dependency) is
+      caught too;
+    - reported: each run writes its test report, kept for later inspection.
+    - Why: tests that depend on someone remembering to run them, or whose results are
+      only on one screen, are skipped or lost. A separate skill for continuous
+      integration and testing may take this over later.
+26. **Check the main branch after every round of merges:** all tests, and a real run;
+    and that each merged pull request took its branch's last commit. Why: a commit pushed
+    while the owner merges misses the merge without any error.
 27. **Done means implemented, tested, reviewed and documented.**
 28. **The first use is a regression test:** the minimal setup a new user starts with (the
     example configuration, one run) is a test that runs with every change. Why: the

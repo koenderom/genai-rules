@@ -108,12 +108,12 @@ proposal.
     not the inside of what that holds. `order.total()`, not
     `order.customer.account.balance`: a chain of dots ties the caller to a structure it
     shouldn't know.
-16. **Limit side effects as much as possible:** decisions and calculations are functions
-    without side effects (the same input gives the same output). The side effects,
-    reading, writing or calling the outside world, sit in a few thin functions at the
-    edge, and each such function's comment says which side effects it has. Why: code
-    without side effects is easier to read, understand and maintain, its behaviour is
-    predictable, and it is tested without mocks.
+16. **Limit side effects as much as possible:** decisions and calculations are pure
+    functions (the same input gives the same output, consistently). The side effects
+    (such as reading, writing, changing global state, calling the outside world) sit
+    within a few thin functions at the edge. Each such function's comment explicitly
+    mentions the side effect it has. Why: pure functions are easier to read, understand
+    and maintain, and behave predictably; they're also tested without mocks.
 17. **Make illegal states unrepresentable ("parse, don't validate"):** turn outside data
     into precise types once, where it enters; inside, a value that exists is valid: a
     status as one of its few allowed values (an enumeration), not any text; an email
