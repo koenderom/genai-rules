@@ -32,11 +32,11 @@ before the design is approved").
 6. **A name says exactly what the value is or what the function does, including its
    criterion:** "highest score first", not "best first".
 7. **Names follow the language's usual hints,** part of its idioms (in Python: `is_` for
-   a yes/no answer, `iter_` for an iterator, `to_` for a conversion).
+   a yes/no answer, `iter_` for an iterator, `to_` for a conversion, ...).
 8. **A name never disagrees with what it holds, and doesn't encode the type** (no `_list`
    on something that may become a set), unless that is common practice in the language.
 9. **A file is named after what it holds; a name carries no history** (no `_new`,
-    `_clean`, `_v2`).
+    `_clean`, `_v2`, ...).
 
 ## Comments
 
@@ -51,7 +51,7 @@ before the design is approved").
 12. **Written for a human reader who doesn't know the code yet:** define a term before
     using it; explain every non-obvious construct where it appears (a regular expression
     with an example of what it matches, an operator with a special meaning, a formula's
-    closed form).
+    closed form, ...).
     - Code that reads an outside format (a web page, another system's records) describes
       that format where it's read: how it's built and which parts are used, with a real
       example.
@@ -107,7 +107,7 @@ before the design is approved").
     to be shared (a cache, a connection) sits behind one small interface, never changed
     directly from several places.
 26. **Standard formats, named explicitly:** whatever a program writes (files, console,
-    logs, messages, data for other systems) names its format in the code and uses the
+    logs, messages, data for other systems, ...) names its format in the code and uses the
     most widely accepted standard: e.g. UTF-8 for text, ISO 8601 for dates and times,
     JSON or CSV for data. Never a platform's default (a system's encoding, locale or date
     format): it differs from machine to machine. Another format only where the receiver

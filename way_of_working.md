@@ -49,7 +49,7 @@ goes through seven stages, in this order; each stage has its own skill:
    - **Fewer, larger steps:** independent commands go in one step; checks are chained in
      one command.
    - **Little output per step:** filter and count in the command itself (count matches,
-     show the first lines, a summary of changes) instead of printing whole files or logs;
+     show the first lines, a summary of changes, ...) instead of printing whole files or logs;
      read only the part of a file that's needed. Command output was two thirds of what
      tools put into that session's context.
    - **Exploration in a helper agent,** where the assistant has one: a broad search runs
@@ -66,7 +66,7 @@ goes through seven stages, in this order; each stage has its own skill:
     restating it (review rules).
 13. **Every task ends with a check against its stage's rules:** before a task counts as
     finished, every rule of its stage is checked. Tools do the checking wherever one can
-    (linters, type checkers, tests, scanners), run automatically; reasoning covers only
+    (linters, type checkers, tests, scanners, ...), run automatically; reasoning covers only
     the rules no tool checks yet. A rule found broken is fixed before the task is
     reported as done.
     - The check covers the assistant's own working rules too (its memory, its

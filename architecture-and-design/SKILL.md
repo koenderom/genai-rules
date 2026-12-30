@@ -20,7 +20,7 @@ When two goals pull in different directions, the higher one wins.
 ## No code before the design is approved
 
 A change that adds or moves a part (module, file, data format, configuration section,
-dependency), or changes how parts work together, starts with a design proposal for the
+dependency, ...), or changes how parts work together, starts with a design proposal for the
 user:
 - the parts and the responsibility of each;
 - the interfaces between them;
@@ -57,7 +57,7 @@ proposal.
    implementation or its history; a wrong use is hard to write, or fails visibly.
 7. **The SOLID principles:**
    - **Single responsibility:** each part (module, class, function, file, configuration
-     section) has one reason to change; its name says which.
+     section, ...) has one reason to change; its name says which.
    - **Open-closed:** adding a variant adds code; it doesn't change existing code.
    - **Liskov substitution:** an implementation can stand in wherever its interface is
      expected, in behaviour, not only in signature: it asks no more of its caller than

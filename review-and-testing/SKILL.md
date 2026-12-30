@@ -26,7 +26,7 @@ How every change is checked before it counts as done.
 4. **Check it against every implementation rule:** names,
    comments, simplicity, consistency with the rest of the code.
 5. **Run all automatic checks** (formatting, linting, type checking, dead-code search,
-   tests): every one passes, with no warnings left.
+   tests, ...): every one passes, with no warnings left.
    - **Coding style is checked by tools, not by eye:** the language's standard formatter
      and linters (in Python, e.g. ruff), configured in the project and run on every
      change. The reviewer's attention goes to what tools can't judge.
@@ -88,7 +88,7 @@ How every change is checked before it counts as done.
     home-made fakes. Test data looks like the real thing, with invented names, so every
     decision rule gets exercised.
     - That includes the incomplete input the outside world sends (an empty record,
-      missing fields, unexpected values): the program handles it without failing.
+      missing fields, unexpected values, ...): the program handles it without failing.
 22. **Tests are fast, independent, repeatable and self-validating:**
     - **fast:** the whole suite runs in seconds, so it runs on every change;
     - **independent:** no test relies on another one's result or order;
