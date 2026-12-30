@@ -21,14 +21,14 @@ When two goals pull in different directions, the higher one wins.
 
 A change that adds or moves a part (module, file, data format, configuration section,
 dependency), or changes how parts work together, starts with a design proposal for the
-owner:
+user:
 - the parts and the responsibility of each;
 - the interfaces between them;
 - where data and configuration live;
 - what changes in existing code;
 - the alternatives considered.
 
-Code starts once the owner approves. Rework after a review counts too: a remark that
+Code starts once the user approves. Rework after a review counts too: a remark that
 changes the structure goes back to this stage. A change inside one function needs no
 proposal.
 

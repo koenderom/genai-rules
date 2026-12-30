@@ -1,6 +1,6 @@
 # Way of working
 
-How the assistant and the project's owner build software together. How the assistant
+How the assistant and the user build software together. How the assistant
 answers, in any conversation, is in [`ai_chat_rules.md`](ai_chat_rules.md). The work
 goes through seven stages, in this order; each stage has its own skill:
 
@@ -14,11 +14,11 @@ goes through seven stages, in this order; each stage has its own skill:
 
 ## Rules for every stage
 
-1. **The owner decides.** Every choice without an obviously right answer, and anything
-   that may affect the project, is the owner's decision. The assistant prepares it: the
+1. **The user decides.** Every choice without an obviously right answer, and anything
+   that may affect the project, is the user's decision. The assistant prepares it: the
    options, their consequences, a recommendation.
-2. **While the owner is away, the assistant keeps working on everything that doesn't
-   need the owner,** and lists what is waiting for a decision.
+2. **While the user is away, the assistant keeps working on everything that doesn't
+   need the user,** and lists what is waiting for a decision.
 3. **Explicit beats implicit, always.** When an agreement is needed, it is requested,
    never assumed.
 4. **Only plain words, in code, documents and messages alike:** no jargon, and no
@@ -39,7 +39,7 @@ goes through seven stages, in this order; each stage has its own skill:
    documents, commit messages and pull requests.
 9. **Keep the working context small, to save tokens:** compress it regularly, or start a
    new conversation when a task is done.
-   - Always under the owner's control: proposed, never done without telling the owner.
+   - Always under the user's control: proposed, never done without telling the user.
      Consecutive tasks may share context that is still needed.
    - Before a new context starts, the relevant context and the status go into a written
      file, so the work can be picked up from there.
@@ -82,14 +82,14 @@ goes through seven stages, in this order; each stage has its own skill:
 ## The stage skills
 
 - The assistant loads a stage skill when a task belongs to that stage (each skill's
-  description says when), or when the owner calls the skill by name.
+  description says when), or when the user calls the skill by name.
 - This file and `ai_chat_rules.md` are the only ones loaded in every conversation; the
   stage skills load only when they're needed, which keeps the working context small
   (rule 9).
 
 ## Using the rules in a project
 
-- The rules stand on their own: they're the owner's way of working with an assistant,
+- The rules stand on their own: they're the user's way of working with an assistant,
   not part of any project. A project's repository doesn't contain them, and its code
   and documents (contributing rules included) don't depend on them or refer to them.
 - One exception: the coding rules a project follows are part of that project, as

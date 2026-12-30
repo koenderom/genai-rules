@@ -11,9 +11,9 @@ How every change is checked before it counts as done.
 
 ### Who reviews
 
-1. **Every change goes through a pull request that the owner reviews line by line.** The
-   assistant never approves or merges; the owner's merge is the approval.
-   - Exception, if the owner agrees: planning and status notes in a private repository
+1. **Every change goes through a pull request that the user reviews line by line.** The
+   assistant never approves or merges; the user's merge is the approval.
+   - Exception, if the user agrees: planning and status notes in a private repository
      go straight to the main branch. Anything that changes the software's behaviour,
      configuration included, still goes through a pull request.
 
@@ -55,7 +55,7 @@ How every change is checked before it counts as done.
 
 13. **Every review comment gets an answer in its thread, starting with what happens to
     it:** for example, code updated (with a link to the commit or pull request), noted in
-    the backlog (with the item), proposed and waiting for the owner's choice, rejected
+    the backlog (with the item), proposed and waiting for the user's choice, rejected
     (with the reason), or only an explanation, with nothing to change. The reviewer knows
     without asking whether something is done now, kept for later, or not at all. Comments
     are fetched again right before answering. When replies in the threads aren't
