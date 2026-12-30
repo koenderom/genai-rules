@@ -1,6 +1,6 @@
 ---
 name: retro
-description: Run a retrospective, like a sprint retro, over a whole conversation: find the user's corrections, additions and feedback, generalise the ones that hold for any project into candidate rules, and propose them as a numbered list for the user's approval. Use when the user asks for a retro, or when a plan ends (planning rule 9).
+description: Run a retrospective, like a sprint retro, over a whole conversation: find the user's corrections, additions and feedback, generalise the ones that hold for any project into candidate rules, and propose them as a numbered list for the user's approval. Use when the user asks for a retro, or when a plan ends (planning: every plan ends with a retrospective).
 ---
 
 # Retrospective
