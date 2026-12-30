@@ -108,10 +108,12 @@ proposal.
     not the inside of what that holds. `order.total()`, not
     `order.customer.account.balance`: a chain of dots ties the caller to a structure it
     shouldn't know.
-16. **Functional core, imperative shell:** decisions and calculations are pure functions
-    (same input, same output, nothing changed elsewhere); the few parts that read, write
-    or call the outside world sit at the edge and stay thin. The core is then testable
-    without mocks.
+16. **Limit side effects as much as possible:** decisions and calculations are functions
+    without side effects (the same input gives the same output). The side effects,
+    reading, writing or calling the outside world, sit in a few thin functions at the
+    edge, and each such function's comment says which side effects it has. Why: code
+    without side effects is easier to read, understand and maintain, its behaviour is
+    predictable, and it is tested without mocks.
 17. **Make illegal states unrepresentable ("parse, don't validate"):** turn outside data
     into precise types once, where it enters; inside, a value that exists is valid: a
     status as one of its few allowed values (an enumeration), not any text; an email

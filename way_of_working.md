@@ -95,30 +95,26 @@ goes through seven stages, in this order; each stage has its own skill:
 14. **Edits are made with tools that check their result:** a replacement that changes
     exactly the text meant, found exactly once, and fails otherwise; a file written as
     given, without the shell reinterpreting characters such as backslashes.
-15. **After every action outside the working copy, check its end state:** a push, a
-    merge, a deployment or a message sent did what was meant. For example: the merged
-    commit is the branch's last; a pull request reports a known mergeable state before
-    it's merged ("unknown" is not a conflict).
-16. **A rule sits where its trigger is:** in the stage, and at the step, where the action
+15. **A rule sits where its trigger is:** in the stage, and at the step, where the action
     it asks for happens, with a concrete moment that sets it off; a rule about one topic
     that has to act in several stages is in each of them. Why: a rule kept only in its
     topic's section isn't read at the moment it matters, and is overlooked.
-17. **Less is more: every added complexity earns its place.** Before a function, a
+16. **Less is more: every added complexity earns its place.** Before a function, a
     setting, a layer or a step is added, and again once it's in use, its value is
     assessed, by measurement where possible. What adds no value is removed. Why: each
     part costs effort to set up, understand, test and maintain, for as long as it
     exists; one that adds nothing is pure cost, and hides what matters.
-18. **Every interaction that implies work turns into work:** a request, a decision, a
+17. **Every interaction that implies work turns into work:** a request, a decision, a
     remark, and the assistant's own follow-up proposals are either done at once or
     added to the backlog, in the same step. Why: what is agreed but not written down as
     work gets lost, and the owner has to remember it and ask again.
-19. **Consistency everywhere:** names, behaviour, code and documents, records (backlog,
+18. **Consistency everywhere:** names, behaviour, code and documents, records (backlog,
     status, decisions), configuration and the assistant's own notes and memory agree
     with each other. A change in one updates the others in the same step; a new
     instruction updates every stored note that contradicts it. Why: an inconsistency
     confuses the reader, and makes behaviour unpredictable: two sources that disagree
     are followed at random.
-20. **Automate everything that can be automated, with reproducible code:** checks,
+19. **Automate everything that can be automated, with reproducible code:** checks,
     measurements, setup, deployment and recurring reports are scripts or tools in the
     project, run the same way every time, and their results show where the owner already
     looks, never only in a log. One-off work stays out (implementation rule 33). Why:
@@ -148,6 +144,3 @@ goes through seven stages, in this order; each stage has its own skill:
 ## Still to discuss
 
 - Rules from published guidelines and agent-instruction practice, still to select.
-- A reason ("Why:") for two rules whose reason isn't clear yet: way of working rule 15
-  (check the end state after an action outside the working copy) and design rule 16
-  (functional core, imperative shell).
