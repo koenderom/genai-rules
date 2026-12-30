@@ -12,7 +12,7 @@ goes through seven stages, in this order; each stage has its own skill:
 6. [Deployment and documentation](deployment-and-documentation/SKILL.md)
 7. [Maintenance](maintenance/SKILL.md)
 
-At the end of every task or group of tasks, or when the user asks: a
+At the end of a task or a conversation, or when the user asks: a
 [retrospective](retro/SKILL.md) (`/retro`).
 
 ## Rules for every stage
