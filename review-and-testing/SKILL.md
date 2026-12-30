@@ -73,9 +73,10 @@ How every change is checked before it counts as done.
 ### After the merge
 
 17. **Check the main branch after every round of merges:** all tests, and a real run.
-18. **Check every pull request, merged ones too, for unanswered comments,** and answer
-    them in their threads (review: every comment gets an answer). Check too that each merged pull request took its
-    branch's last commit; commits that missed the merge go into a new pull request.
+18. **Check every pull request, merged ones too, for unanswered comments,** and answer them
+    in their threads (review: every comment gets an answer). Check too that each merged pull
+    request took its branch's last commit; commits that missed the merge go into a new pull
+    request.
 
 ## Testing
 
