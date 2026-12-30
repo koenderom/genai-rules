@@ -1,0 +1,42 @@
+---
+name: debugging
+description: Rules for finding and fixing a bug. Use when a test fails unexpectedly, when a program crashes or gives a wrong result, or when a bug is reported, before any fix is proposed. Not for a new test that fails on purpose because its code isn't written yet.
+---
+
+# Debugging
+
+How a problem goes from a symptom to a fix. The steps are done in this order.
+
+1. **Root cause first:** no fix is proposed before the root cause is confirmed.
+2. **Reproduce the failure reliably:** find the input and the steps that make it fail
+   every time, and put them in a test where possible. If it can't be reproduced, collect
+   more facts; don't guess.
+3. **Check recent changes first:** code, dependencies, configuration and environment. What
+   changed since it last worked is the most likely cause.
+4. **Narrow the scope until one part of the code is left:** refine the reproduction and
+   inspect the code, in turns. Each round makes the failing case smaller or rules out a
+   part of the code.
+   - **One hypothesis at a time:** state it ("X causes this, because Y"), and test it with
+     the smallest possible change. If it's wrong, undo that change before the next one.
+   - **With several components, log what goes in and what comes out of each,** in one run.
+     The logs show where the data goes wrong; inspect that component next. Remove the
+     extra logging afterwards.
+5. **Confirm the root cause:** state which code causes the failure and why, and show it
+   with evidence. A cause that explains only part of the symptoms isn't confirmed.
+6. **Add at least one dedicated unit test, designed around the root cause:** it fails
+   because of that cause, not for another reason.
+   - **The test that failed first stays as it was:** it may catch other problems too. For
+     the search, refine a copy.
+   - From here on, neither test is changed (review and testing rule 24, a test is never
+     changed to make it pass).
+7. **Fix the root cause, not the symptom,** until both tests pass. Then run all tests.
+8. **After three failed fixes, stop and question the design:** the problem is probably in
+   the structure, not in one place. Tell the owner what was tried and what each attempt
+   showed, and go back to architecture and design.
+9. **When the cause lies outside the code** (another system, the network, timing):
+   - inform the user: what was checked, what was ruled out, and what remains uncertain;
+   - record it where the next person looks;
+   - propose how the program handles the failure (a retry, a time limit, a clear message),
+     and which logging would show the cause next time.
+10. **The commit message names the problem that the fix solves,** and the pull request
+    refers to it (implementation rule 34, what a commit message says).

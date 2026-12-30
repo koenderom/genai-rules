@@ -28,6 +28,9 @@ owner:
 - what changes in existing code;
 - the alternatives considered.
 
+The proposal is challenged before the owner is asked to approve it, with the
+[grill-and-roast skill](../grill-and-roast/SKILL.md).
+
 Code starts once the owner approves. Rework after a review counts too: a remark that
 changes the structure goes back to this stage. A change inside one function needs no
 proposal.

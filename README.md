@@ -14,9 +14,12 @@ building software with one, from requirements to maintenance.
   its stage. A skill stands on its own, or through a reference to a shared part; nothing
   is written twice. The folders sit at the top level, so the repository works as a
   project's `.claude/skills/`, as `~/.claude/skills/`, or as a plugin.
+- **Skills for more than one stage:** `debugging/` (from a symptom to a fix),
+  `grill-and-roast/` (challenges a proposal) and `retro/` (turns feedback into better
+  rules). The first two use third-party ideas, credited in their `SOURCE.md`.
 - **Third-party skills, one folder each,** copied in so they come along in every project:
-  `clean-code/`, `python-best-practices/`. Each folder keeps its own license, and a `SOURCE.md` with
-  where it comes from and how to update it.
+  `clean-code/`, `python-best-practices/`, `handoff/`. Each folder keeps its own
+  license, and a `SOURCE.md` with where it comes from and how to update it.
 - **[`SOURCES.md`](SOURCES.md):** where the named principles come from, and related work.
   For the reader; not loaded.
 - **One folder per assistant** holds only what that assistant needs on top: for Claude,

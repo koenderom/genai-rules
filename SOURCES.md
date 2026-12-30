@@ -15,6 +15,8 @@ reader, not the assistant: this file isn't loaded with the rules.
 - **Writing style:** *ASD-STE100 Simplified Technical English, Standard for Technical
   Documentation*, Issue 9 (15 January 2025), ASD (Aerospace, Security and Defence
   Industries Association of Europe); [asd-ste100.org](https://www.asd-ste100.org).
+- **Similar ideas in the same grammatical form (parallel construction):** William Strunk
+  Jr., *The Elements of Style* (1918), rule 15.
 
 ## Architecture and design
 
