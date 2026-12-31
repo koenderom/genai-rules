@@ -26,7 +26,8 @@ takes place.
    to hold in every possible project. Everything project-specific stays out of these
    rules: the project's requirements, its configuration, its domain, its people and
    names (genai-rules never names a project). A lesson for one project only goes in that
-   project's own documents (as a non-functional requirement, ...).
+   project's own documents: a non-functional requirement, the project's own way of
+   working, the assistant's memory for that project, ...
 4. **Check each candidate against the existing rules:**
    - already covered: then why it was missed (the rule unclear, without a trigger, in
      the wrong place) and how to sharpen it, instead of adding a second rule;
