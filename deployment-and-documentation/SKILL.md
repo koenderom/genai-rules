@@ -49,6 +49,12 @@ How changes are published, and how the project explains itself.
     other things that change ("the four configuration files"), and no list that repeats
     what the code or a directory already shows. Name the thing, or link to where it's
     kept.
+13. **The documents change with the code, in the same change:** every design or
+    implementation choice that differs from what the documents say (the architecture,
+    the requirements, the user guide, the example configuration, ...) updates them in
+    the same pull request. Before a change is done, check which existing documents describe
+    the part it touches. A document that lags behind misleads its reader more than a
+    missing one; a full review of all documents later doesn't replace this.
 14. **Getting started makes the first run as frictionless as possible,** and holds the
     prerequisites: what the first run by hand needs, then each optional addition with
     what it adds. Trivial things are left out; a minimum version gives its reason.

@@ -25,7 +25,8 @@ user:
 - the parts and the responsibility of each;
 - the interfaces between them;
 - where data and configuration live;
-- what changes in existing code;
+- what changes in existing code, and in the documents that describe it (documentation:
+  the documents change with the code);
 - the alternatives considered.
 
 Code starts once the user approves. Rework after a review counts too: a remark that
@@ -128,3 +129,7 @@ proposal.
     restarted safely after a failure partway.
 20. **Choosing among many options:** score each against the requirements and against
     the goals and rules here, and propose only the best.
+21. **A design choice that differs from the documented architecture or requirements
+    updates those documents in the same change** (documentation: the documents change
+    with the code): the approved proposal names them, and the change that builds it
+    updates them.

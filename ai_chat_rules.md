@@ -47,6 +47,10 @@ propose options for the user to choose from.
    without looking anything up: what the decision is about, why it's needed now, and
    what each option leads to. A number from a list (a backlog item, a rule) or a
    two-word label is not context: the user may not remember it.
+   - The same for every reference, in any message: a numbered item names the list it is
+     in, and a few words on what it is where that helps: "backlog item 12 (export to
+     CSV)" or "pull request 34 (faster search)", not "12" or "[12]". Two lists can use
+     the same numbers.
 10. **Two or three options, numbered, with a recommendation:** each with its main pros
     and cons in brief. The user can answer with the numbers alone, so steering takes
     little typing. One option leaves no choice; more than three is a menu.
