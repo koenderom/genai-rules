@@ -33,8 +33,9 @@ At the end of a task or a conversation, or when the user asks: a
      buried in a long text, or in an exchange between agents, is missed.
 3. **Explicit beats implicit, always.** When an agreement is needed, it is requested,
    never assumed.
-4. **Only plain words, in code, documents and messages alike:** no jargon, and no
-   abbreviation that isn't obvious to any reader.
+4. **Only plain words, in code, documents and messages alike,** and in every name the
+   assistant gives (files, folders, branches, ...): no jargon, and no abbreviation that
+   isn't obvious to any reader ("worktrees/readme", not "wt-readme").
 5. **A remark about one place is a rule for every place it applies.** Find the other
    places and change them the same way.
 6. **Say what wasn't verified.** Work is reported as done only when it is; anything only
@@ -123,6 +124,14 @@ At the end of a task or a conversation, or when the user asks: a
     looks, never only in a log. One-off work stays out (implementation: one-off work
     isn't kept). Why: work done by hand is skipped when nobody thinks of it, done
     differently each time, and its result is not seen.
+20. **Keep together what belongs together, temporary things too:** everything the
+    assistant creates for a project stays inside the project's folder, in a place named
+    for what it holds (e.g. `worktrees/` for the git worktrees); nothing is scattered
+    across the computer. Why: it can be found, reviewed and cleaned up in one place.
+21. **Clean up after yourself:** whatever is clearly temporary and confirmed no longer
+    needed is removed (a worktree after its merge, a scratch file after its use, a
+    helper process after its job). A removal that fails is reported, not left behind.
+    Why: leftovers clutter the workspace and hide what still matters.
 
 ## The stage skills
 
