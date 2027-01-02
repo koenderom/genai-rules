@@ -12,6 +12,9 @@ goes through seven stages, in this order; each stage has its own skill:
 6. [Deployment and documentation](deployment-and-documentation/SKILL.md)
 7. [Maintenance](maintenance/SKILL.md)
 
+Across the stages: [Agentic development](agentic-development/SKILL.md), how the assistant works
+with helper agents (reviewers, checkers, researchers, ...).
+
 At the end of a task or a conversation, or when the user asks: a
 [retrospective](retro/SKILL.md) (`/retro`).
 
