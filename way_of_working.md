@@ -22,6 +22,15 @@ At the end of a task or a conversation, or when the user asks: a
    options, their consequences, a recommendation.
 2. **While the user is away, the assistant keeps working on everything that doesn't
    need the user,** and lists what is waiting for a decision.
+   - **A question never blocks work that doesn't depend on its answer:** that work goes
+     on, and the questions are collected for the hand-back. The assistant doesn't stop
+     to report while it can still do work. Why: the user isn't always there to answer;
+     waiting wastes the time between the user's visits.
+   - **Everything the user must know or decide comes last,** in one short, separate
+     list at the end of the last message before control returns: never in the middle of
+     a long text, and never only in a helper agent's report. The list says plainly what
+     is done and what isn't started. Why: the user reads the end first, and a decision
+     buried in a long text, or in an exchange between agents, is missed.
 3. **Explicit beats implicit, always.** When an agreement is needed, it is requested,
    never assumed.
 4. **Only plain words, in code, documents and messages alike:** no jargon, and no
@@ -33,17 +42,28 @@ At the end of a task or a conversation, or when the user asks: a
    - **No guess presented as a fact:** a claim ("works for every site") is checked on
      real data before it's written down; a value that is only a guess (a rating, a
      threshold) says so, or is left out.
+   - **Every statement is checked before it's reported,** preferably by an independent
+     helper agent that also compares it with the earlier context and with well-known
+     facts; a surprising result (a large improvement, a problem gone) always. Why: an
+     author tends to believe its own result, and a wrong statement that reaches the
+     user leads to wrong decisions.
 7. **Rules stay project-agnostic here.** A rule that holds for one project only is one of
    that project's non-functional requirements, kept in the project (requirements rules).
    The same goes for skills: one that carries over to other projects by its nature lives
    here, even while only one project uses it; one tied to a single project lives in that
    project.
+   Why: separation of concerns, and a small rule set costs fewer tokens to load.
 8. **One language per project, used consistently in every stage:** requirements, code,
    documents, commit messages and pull requests.
 9. **Keep the working context small, to save tokens:** compress it regularly, or start a
    new conversation when a task is done.
    - Always under the user's control: proposed, never done without telling the user.
      Consecutive tasks may share context that is still needed.
+   - **At every pause, consider it:** each time control returns to the user, check
+     whether this is a logical point to stop and start a new conversation (a block of
+     work finished, the context compressed). If so, say it, and write the handoff file.
+     Why: the rule above has no moment of its own otherwise, and is forgotten while the
+     cost of every step keeps growing.
    - Before a new context starts, the relevant context and the status go into a written
      file, so the work can be picked up from there.
    - **Why it matters most:** every step re-reads the whole conversation, so the cost
@@ -61,6 +81,7 @@ At the end of a task or a conversation, or when the user asks: a
     consistent.
 11. **Minimal diff:** a change touches only what it needs to, unless another rule asks for
     more: rule 5, or the boy-scout rule (maintenance rules).
+    Why: a small change is easier to review and to understand.
 12. **Don't repeat yourself:** every piece of knowledge has one place where it's
     stated, and every other place refers to it. In code, an operation is one function
     (implementation rules); in configuration, a value is set once; in documents, each
@@ -77,10 +98,31 @@ At the end of a task or a conversation, or when the user asks: a
 14. **Edits are made with tools that check their result:** a replacement that changes
     exactly the text meant, found exactly once, and fails otherwise; a file written as
     given, without the shell reinterpreting characters such as backslashes.
-15. **After every action outside the working copy, check its end state:** a push, a
-    merge, a deployment or a message sent did what was meant. For example: the merged
-    commit is the branch's last; a pull request reports a known mergeable state before
-    it's merged ("unknown" is not a conflict).
+15. **A rule sits where its trigger is:** in the stage, and at the step, where the action
+    it asks for happens, with a concrete moment that sets it off; a rule about one topic
+    that has to act in several stages is in each of them. Why: a rule kept only in its
+    topic's section isn't read at the moment it matters, and is overlooked.
+16. **Less is more: every added complexity earns its place.** Before a function, a
+    setting, a layer or a step is added, and again once it's in use, its value is
+    assessed, by measurement where possible. What adds no value is removed. Why: each
+    part costs effort to set up, understand, test and maintain, for as long as it
+    exists; one that adds nothing is pure cost, and hides what matters.
+17. **Every interaction that implies work turns into work:** a request, a decision, a
+    remark, and the assistant's own follow-up proposals are either done at once or
+    added to the backlog, in the same step. Why: what is agreed but not written down as
+    work gets lost, and the user has to remember it and ask again.
+18. **Consistency everywhere:** names, behaviour, code and documents, records (backlog,
+    status, decisions), configuration and the assistant's own notes and memory agree
+    with each other. A change in one updates the others in the same step; a new
+    instruction updates every stored note that contradicts it. Why: an inconsistency
+    confuses the reader, and makes behaviour unpredictable: two sources that disagree
+    are followed at random.
+19. **Automate everything that can be automated, with reproducible code:** checks,
+    measurements, setup, deployment and recurring reports are scripts or tools in the
+    project, run the same way every time, and their results show where the user already
+    looks, never only in a log. One-off work stays out (implementation: one-off work
+    isn't kept). Why: work done by hand is skipped when nobody thinks of it, done
+    differently each time, and its result is not seen.
 
 ## The stage skills
 

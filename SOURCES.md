@@ -45,7 +45,8 @@ reader, not the assistant: this file isn't loaded with the rules.
   Sense of Style", OOPSLA (1988).
 - **Information hiding:** David Parnas, "On the Criteria To Be Used in Decomposing Systems
   into Modules", *Communications of the ACM* (1972).
-- **Functional core, imperative shell:** Gary Bernhardt,
+- **Functional core, imperative shell** (design rule "Limit side effects as much as
+  possible"): Gary Bernhardt,
   ["Functional Core, Imperative Shell"](https://www.destroyallsoftware.com/screencasts/catalog/functional-core-imperative-shell)
   (screencast) and ["Boundaries"](https://www.destroyallsoftware.com/talks/boundaries)
   (talk, SCNA 2012).

@@ -43,6 +43,8 @@ How every change is checked before it counts as done.
 9. **Always against the main branch:** no pull request built on top of another, no
    pair that undoes and redoes the same change. An automated check fails any pull
    request whose base isn't the main branch (rule 26).
+   Why: the order of the work stays clear: each pull request stands on the main branch
+   alone.
 10. **Small enough to review in one sitting;** a larger change is split into pull
     requests that each stand on their own.
 11. **The title says in plain words what changes,** and "merge after ..." when it depends
@@ -68,14 +70,20 @@ How every change is checked before it counts as done.
     remark about one place is a rule for every place).
 15. **No rewriting of history under review:** no force-push to a pull request being
     reviewed; bring it up to date by merging the main branch into it.
+    Why: the history of a review stays reproducible and understandable.
 16. **Pull requests are referred to by clickable links,** never by bare numbers.
 
 ### After the merge
 
-17. **Check the main branch after every round of merges:** all tests, and a real run.
+17. **A merged pull request took its branch's last commit,** checked after every round
+    of merges. Why: a commit pushed while the user merges misses the merge without any
+    error. Commits that missed the merge go into a new pull request.
+    - The one exception is deliberate: the last commits of a branch are left out because
+      they didn't have the expected effect (an experiment that didn't improve the result
+      enough). The pull request then says which commits are left out, and why.
 18. **Check every pull request, merged ones too, for unanswered comments,** and answer
-    them in their threads (rule 13). Check too that each merged pull request took its
-    branch's last commit; commits that missed the merge go into a new pull request.
+    them in their threads ("Every review comment gets an answer in its thread", above).
+    Why: completeness: no piece of feedback is overlooked.
 
 ## Testing
 
@@ -106,8 +114,24 @@ How every change is checked before it counts as done.
 25. **Test coverage is measured, and as high as possible:** how much of the code the
     tests run, and, where the program can run on real data, how much a real run runs.
     Code that neither runs is signalled; what to do with it is the authors' call.
-26. **Every check runs automatically on every change, and gives the same result every
-    time:** tests, linters and type checks run on every push (continuous integration), on
-    each supported version of the language. Dependencies are pinned, so any run can be
-    reproduced; no step depends on a manual procedure.
-27. **Done means implemented, tested, reviewed and documented.**
+26. **Testing is automated in three ways, and gives the same result every time:**
+    - run by a script: one command runs every test and check (tests, linters, type
+      checks), on each supported version of the language, with pinned dependencies, so
+      any run can be reproduced; no step depends on a manual procedure;
+    - preferably triggered automatically: on every push (continuous integration), and on
+      a regular schedule, so a change outside the code (a site, a service, a
+      dependency) is caught too;
+    - reported: each run writes its test report, kept for later inspection. The report
+      holds the code's version (commit hash or tag, and the date), the environment (the
+      language's version, the operating system), a pass and fail overview, the details
+      of each failure (the test, what was expected, what came out), and the coverage in
+      each of its measures (lines, branches; per file and in total).
+    - Why: tests that depend on someone remembering to run them, or whose results are
+      only on one screen, are skipped or lost. A separate skill for continuous
+      integration and testing may take this over later.
+27. **Check the main branch after every round of merges:** all tests, and a real run.
+28. **Done means implemented, tested, reviewed and documented.**
+29. **The first use is a regression test:** the minimal setup a new user starts with (the
+    example configuration, one run) is a test that runs with every change. Why: the
+    first use is the one most easily broken by changes made for advanced use, and the
+    one that decides whether a new user stays (requirements: the first use takes little effort).

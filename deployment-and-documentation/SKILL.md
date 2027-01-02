@@ -38,10 +38,13 @@ How changes are published, and how the project explains itself.
 8. **Bullets over prose, short lines,** and the writing rules of `ai_chat_rules.md`.
 9. **No dates or names on rules.** The one exception: a measured number keeps the date it
    was measured on, next to it.
+   Why: version control already records who changed what and when.
 10. **Instructions that were never tried are marked as such** (an untested platform, an
    unused feature).
 11. **A rule for one assistant's way of working stays out of the project's documents,**
     which every contributor reads.
+    Why: separation of concerns: the project's documents serve every contributor, whatever
+    assistant they use.
 12. **No detail that an update makes obsolete:** no count of files, options, sources or
     other things that change ("the four configuration files"), and no list that repeats
     what the code or a directory already shows. Name the thing, or link to where it's
@@ -52,3 +55,8 @@ How changes are published, and how the project explains itself.
     the same pull request. Before a change is done, check which existing documents describe
     the part it touches. A document that lags behind misleads its reader more than a
     missing one; a full review of all documents later doesn't replace this.
+14. **Getting started makes the first run as frictionless as possible,** and holds the
+    prerequisites: what the first run by hand needs, then each optional addition with
+    what it adds. Trivial things are left out; a minimum version gives its reason.
+    Why: every extra step before the first result loses users, and a prerequisite that
+    is missing or unclear stops the first run.

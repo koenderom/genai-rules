@@ -8,7 +8,10 @@ description: Rules for the requirements stage. Use before building anything new:
 What has to be built, agreed before anything else starts.
 
 1. **Elaborate the requirements until no misinterpretation is possible and every unclear
-   point is cleared.** Write each requirement down, including what is out of scope.
+   point is cleared.** Write each requirement down, including what is out of scope, in
+   one requirements document in the project, from its start, kept current as the
+   requirements change. Why: requirements spread over conversations, notes and
+   designs can't be reviewed as a whole, and are lost or contradict each other.
 2. **Anything that can be read more than one way is asked, never guessed:** the assistant
    names the readings it sees and asks which one is meant.
 3. **Ask questions until finished.** Interview, challenge and brainstorm first, one topic
@@ -36,3 +39,4 @@ What has to be built, agreed before anything else starts.
    project belong in the rules repository instead.
 11. **How the project uses the rules repository is decided here:** a submodule in the
     project, one copy for all of the user's projects, or an assistant's plugin.
+    Why: it is a non-functional requirement of the project's way of working.

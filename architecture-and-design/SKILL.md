@@ -45,7 +45,10 @@ proposal.
    - Abstract a recurring structure once it has appeared three times, not at the first
      repetition. A verbatim copy of code is removed at once (implementation rule on
      duplicated code).
-   - Make it right and clear first; make it fast only where measurements show the need.
+   - Functionality first, optimisation later: the base layer works, simply, before any
+     optimisation (speed, efficiency, cost, quota use) is added, and an optimisation is
+     added only where measurements show the need. Why: an optimisation on a base that
+     doesn't work yet optimises the wrong thing, and makes the base harder to fix.
    - The fewest elements: once the code passes its tests, says what it's for and has no
      duplication, every other class, function, parameter or layer goes.
 4. **Consistency:** one design approach throughout the project; a variation needs a
@@ -78,9 +81,11 @@ proposal.
      data.
 9. **Organize by subject, not by processing stage:** everything about one subject (its
    checks, its calculation) sits together.
+   Why: a human reader finds and understands one subject in one place.
 10. **Keep structure; don't flatten it:** pass the whole object, not a string glued
    together from its parts. A decision that may grow smarter later is a function of its
    own, taking the whole object.
+    Why: the structure itself explains how the parts relate.
 11. **Specifics live in configuration, not in the code:** personal values, preferences
    and thresholds are configured, in files that may be kept private; the code stays
    general. Examples and tests use invented data.
@@ -104,14 +109,17 @@ proposal.
     not the inside of what that holds. `order.total()`, not
     `order.customer.account.balance`: a chain of dots ties the caller to a structure it
     shouldn't know.
-16. **Functional core, imperative shell:** decisions and calculations are pure functions
-    (same input, same output, nothing changed elsewhere); the few parts that read, write
-    or call the outside world sit at the edge and stay thin. The core is then testable
-    without mocks.
+16. **Limit side effects as much as possible:** decisions and calculations are pure
+    functions (the same input gives the same output, consistently). The side effects
+    (such as reading, writing, changing global state, calling the outside world) sit
+    within a few thin functions at the edge. Each such function's comment explicitly
+    mentions the side effect it has. Why: pure functions are easier to read, understand
+    and maintain, and behave predictably; they're also tested without mocks.
 17. **Make illegal states unrepresentable ("parse, don't validate"):** turn outside data
     into precise types once, where it enters; inside, a value that exists is valid: a
     status as one of its few allowed values (an enumeration), not any text; an email
     address as its own type, not a string checked again at every use.
+    Why: robustness: a state that can't be made can't cause a bug.
 18. **Robustness principle (Postel's law):** be liberal in what you accept from websites,
     feeds, files and users, conservative in what you produce. Tolerated bad input is
     logged, never silently fixed or dropped. What the software produces follows the most
