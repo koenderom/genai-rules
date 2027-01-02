@@ -1,6 +1,6 @@
 ---
 name: deployment-and-documentation
-description: Rules for publishing and documentation. Use when committing, merging or publishing, and when writing or changing documentation (README, guides, rules, notes).
+description: Rules for publishing and documentation. Use when committing, merging or publishing, and when writing or changing documentation (README, guides, rules, notes, ...).
 ---
 
 # 6. Deployment and documentation

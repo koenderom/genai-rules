@@ -52,7 +52,7 @@ At the end of a task or a conversation, or when the user asks: a
    - **Fewer, larger steps:** independent commands go in one step; checks are chained in
      one command.
    - **Little output per step:** filter and count in the command itself (count matches,
-     show the first lines, a summary of changes) instead of printing whole files or logs;
+     show the first lines, a summary of changes, ...) instead of printing whole files or logs;
      read only the part of a file that's needed. Command output was two thirds of what
      tools put into that session's context.
    - **Exploration in a helper agent,** where the assistant has one: a broad search runs
@@ -60,7 +60,8 @@ At the end of a task or a conversation, or when the user asks: a
 10. **A change matches the style of the file it changes,** so the project stays
     consistent.
 11. **Minimal diff:** a change touches only what it needs to, unless another rule asks for
-    more: rule 5, or the boy-scout rule (maintenance rules).
+    more: a remark about one place is a rule for every place, or the boy-scout rule
+    (maintenance).
 12. **Don't repeat yourself:** every piece of knowledge has one place where it's
     stated, and every other place refers to it. In code, an operation is one function
     (implementation rules); in configuration, a value is set once; in documents, each
@@ -69,7 +70,7 @@ At the end of a task or a conversation, or when the user asks: a
     restating it (review rules).
 13. **Every task ends with a check against its stage's rules:** before a task counts as
     finished, every rule of its stage is checked. Tools do the checking wherever one can
-    (linters, type checkers, tests, scanners), run automatically; reasoning covers only
+    (linters, type checkers, tests, scanners, ...), run automatically; reasoning covers only
     the rules no tool checks yet. A rule found broken is fixed before the task is
     reported as done.
     - The check covers the assistant's own working rules too (its memory, its
@@ -87,8 +88,7 @@ At the end of a task or a conversation, or when the user asks: a
 - The assistant loads a stage skill when a task belongs to that stage (each skill's
   description says when), or when the user calls the skill by name.
 - This file and `ai_chat_rules.md` are the only ones loaded in every conversation; the
-  stage skills load only when they're needed, which keeps the working context small
-  (rule 9).
+  stage skills load only when they're needed, which keeps the working context small.
 
 ## Using the rules in a project
 

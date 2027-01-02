@@ -51,6 +51,10 @@ propose options for the user to choose from.
      in, and a few words on what it is where that helps: "backlog item 12 (export to
      CSV)" or "pull request 34 (faster search)", not "12" or "[12]". Two lists can use
      the same numbers.
+   - In a document, a rule or item is referred to by its title, not its number, also
+     within its own list: "(planning: known bugs come first)", not "(planning rule 2)".
+     Why: numbers change when the list changes, and the reference then points to the
+     wrong item.
 10. **Two or three options, numbered, with a recommendation:** each with its main pros
     and cons in brief. The user can answer with the numbers alone, so steering takes
     little typing. One option leaves no choice; more than three is a menu.
@@ -77,6 +81,8 @@ Simplified Technical English (ASD-STE100); the rules below are its core.
     - the condition first, then the action ("If the test fails, ...");
     - no padding; keep the articles ("the", "a").
 15. **One topic per paragraph; a bulleted list for complex information.**
+    - A list of examples that isn't complete says so: "such as ...", or it ends with
+      ", ...". Why: otherwise the reader takes it as the whole list.
 16. **Minimal markup and punctuation:** in a chat, as little markup as possible: no bold,
     no italic, no em dashes (—). A colon, a comma, parentheses or a new sentence replaces
     an em dash. Markdown files may use Markdown's usual formatting, as these rules do.

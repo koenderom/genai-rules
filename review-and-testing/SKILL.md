@@ -26,7 +26,7 @@ How every change is checked before it counts as done.
 4. **Check it against every implementation rule:** names,
    comments, simplicity, consistency with the rest of the code.
 5. **Run all automatic checks** (formatting, linting, type checking, dead-code search,
-   tests): every one passes, with no warnings left.
+   tests, ...): every one passes, with no warnings left.
    - **Coding style is checked by tools, not by eye:** the language's standard formatter
      and linters (in Python, e.g. ruff), configured in the project and run on every
      change. The reviewer's attention goes to what tools can't judge.
@@ -42,7 +42,7 @@ How every change is checked before it counts as done.
 
 9. **Always against the main branch:** no pull request built on top of another, no
    pair that undoes and redoes the same change. An automated check fails any pull
-   request whose base isn't the main branch (rule 26).
+   request whose base isn't the main branch (testing: every check runs automatically).
 10. **Small enough to review in one sitting;** a larger change is split into pull
     requests that each stand on their own.
 11. **The title says in plain words what changes,** and "merge after ..." when it depends
@@ -73,9 +73,10 @@ How every change is checked before it counts as done.
 ### After the merge
 
 17. **Check the main branch after every round of merges:** all tests, and a real run.
-18. **Check every pull request, merged ones too, for unanswered comments,** and answer
-    them in their threads (rule 13). Check too that each merged pull request took its
-    branch's last commit; commits that missed the merge go into a new pull request.
+18. **Check every pull request, merged ones too, for unanswered comments,** and answer them
+    in their threads (review: every comment gets an answer). Check too that each merged pull
+    request took its branch's last commit; commits that missed the merge go into a new pull
+    request.
 
 ## Testing
 
@@ -88,7 +89,7 @@ How every change is checked before it counts as done.
     home-made fakes. Test data looks like the real thing, with invented names, so every
     decision rule gets exercised.
     - That includes the incomplete input the outside world sends (an empty record,
-      missing fields, unexpected values): the program handles it without failing.
+      missing fields, unexpected values, ...): the program handles it without failing.
 22. **Tests are fast, independent, repeatable and self-validating:**
     - **fast:** the whole suite runs in seconds, so it runs on every change;
     - **independent:** no test relies on another one's result or order;
