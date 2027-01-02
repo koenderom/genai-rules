@@ -40,3 +40,20 @@ How a problem goes from a symptom to a fix. The steps are done in this order.
      message, ...), and which logging would show the cause next time.
 10. **The commit message names the problem that the fix solves,** and the pull request
     refers to it (implementation: a commit message says only what the code doesn't).
+11. **Could a rule have prevented it?** For every bug, found during development or after
+    release: check the existing rules.
+    - A rule that would have prevented it: find why it wasn't applied, and fix that too
+      (e.g. existing code older than the rule: every place that breaks it is a known bug,
+      way of working rule 5).
+    - No rule would have: propose one that prevents this kind of bug, to the user.
+    - A new rule states a well-known best practice, by its usual name (e.g. database
+      normalization, fail fast), not the case at hand: rules for one project or one bug
+      pile up and no longer get read.
+12. **A bug found after release gets a read-out to the user,** once it's fixed: what
+    happened and what it affected, the root cause, the fix, what prevents it next time
+    (rule 11), and what is still open.
+13. **A data repair is code:** a script that changes stored data, even one run once and
+    never committed, follows the same rules as the program (review and testing: all code,
+    one-off code too). It goes through the program's own functions, not a raw change of
+    one field; it first runs on a backup or a copy, and the program's checks run on the
+    repaired data before it's used again.

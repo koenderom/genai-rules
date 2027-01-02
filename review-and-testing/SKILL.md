@@ -7,6 +7,10 @@ description: Rules for review and testing. Use when preparing or reviewing a pul
 
 How every change is checked before it counts as done.
 
+**All code, one-off code too:** a script run once and never committed (a data repair, a
+migration, a measurement) follows the same rules as the program: design, review and
+tests. Not keeping it is no reason for less care: what it does to data or decisions stays.
+
 ## Review
 
 ### Who reviews
