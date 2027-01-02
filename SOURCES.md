@@ -15,6 +15,8 @@ reader, not the assistant: this file isn't loaded with the rules.
 - **Writing style:** *ASD-STE100 Simplified Technical English, Standard for Technical
   Documentation*, Issue 9 (15 January 2025), ASD (Aerospace, Security and Defence
   Industries Association of Europe); [asd-ste100.org](https://www.asd-ste100.org).
+- **Similar ideas in the same grammatical form (parallel construction):** William Strunk
+  Jr., *The Elements of Style* (1918), rule 15.
 
 ## Architecture and design
 
@@ -98,3 +100,36 @@ reader, not the assistant: this file isn't loaded with the rules.
 - **The boy-scout rule:** Robert C. Martin, *Clean Code* (2008), chapter 1.
 - **Broken windows:** Andrew Hunt and David Thomas, *The Pragmatic Programmer* (1999),
   after James Q. Wilson and George Kelling's "broken windows" theory (1982).
+
+## Third-party skills
+
+Each folder keeps its license next to the skill, with the copyright line, as the
+license asks of every copy.
+
+- **Copied in:** to update, copy the files again from the source, make the changes again,
+  and record the new commit here.
+  - `clean-code/`: [wondelai/skills](https://github.com/wondelai/skills), `clean-code/`
+    (the `SKILL.md` and its `references/`), at commit `d8d5d75`; MIT. Unchanged. It
+    replaces the clean-code skill from ClawForge used before, whose source states no
+    license.
+  - `python-best-practices/`:
+    [rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit),
+    `skills/python-best-practices/SKILL.md`, at commit `ebdf1d5`; Apache License 2.0.
+    Unchanged.
+  - `handoff/`: [mattpocock/skills](https://github.com/mattpocock/skills),
+    `skills/productivity/handoff/SKILL.md`, by Matt Pocock, at commit `558baad`; MIT.
+    One change: the document is saved in `.handoff/` in the working directory, kept out
+    of git, not in the temporary folder.
+- **Ideas taken, text rewritten:**
+  - `debugging/`: [obra/superpowers](https://github.com/obra/superpowers),
+    `skills/systematic-debugging/`, by Jesse Vincent, at commit `522986d`; MIT. Checking
+    recent changes first, one hypothesis at a time, logging at the border of each
+    component, stopping after three failed fixes, and what to do when the cause lies
+    outside the code.
+  - `grill-and-roast/`: [mattpocock/skills](https://github.com/mattpocock/skills),
+    `grill-me` and `grilling`, by Matt Pocock, at commit `558baad`: the interview in
+    rounds, the order of the decisions, facts looked up and decisions asked; and
+    [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills),
+    `productivity/roast`, by Alireza Rezvani, at commit `40b19f3`: the five critics, the
+    judge, the verdict and the cheapest test. Both MIT. Merged into one sequence, for any
+    proposal, one topic per round, no scores and no scripts.

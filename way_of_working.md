@@ -44,8 +44,8 @@ At the end of a task or a conversation, or when the user asks: a
    new conversation when a task is done.
    - Always under the user's control: proposed, never done without telling the user.
      Consecutive tasks may share context that is still needed.
-   - Before a new context starts, the relevant context and the status go into a written
-     file, so the work can be picked up from there.
+   - Before a new context starts, the context and the status go into a handoff document
+     (chat rules: a handoff document before a new conversation).
    - **Why it matters most:** every step re-reads the whole conversation, so the cost
      grows with its length. Measured on one long session: nearly all tokens were the
      conversation read again from the cache.

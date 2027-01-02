@@ -7,6 +7,10 @@ description: Rules for review and testing. Use when preparing or reviewing a pul
 
 How every change is checked before it counts as done.
 
+**All code, one-off code too:** a script run once and never committed (a data repair, a
+migration, a measurement) follows the same rules as the program: design, review and
+tests. Not keeping it is no reason for less care: what it does to data or decisions stays.
+
 ## Review
 
 ### Who reviews
@@ -99,6 +103,7 @@ How every change is checked before it counts as done.
       kind of data as the program in use, so a pass means the real run works too.
 23. **A bug gets a failing test first:** reproduce it in a test that fails, then fix the
     code until the test passes. The test stays, so the same bug is found only once.
+    The [debugging skill](../debugging/SKILL.md) says how to find the cause first.
 24. **Tests come first, and a test is never changed to make it pass:** tests are written
     from the requirements and reviewed before the code, and the code is written until they
     pass. A test changes only for a clear mistake in the test itself, confirmed as such;

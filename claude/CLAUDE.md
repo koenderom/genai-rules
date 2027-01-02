@@ -16,9 +16,9 @@ stage next to it, loaded when needed.
      `git clone <repository URL> .claude/skills`;
    - a `CLAUDE.local.md` in the project's folder gets one line:
      `@.claude/skills/claude/CLAUDE.md`;
-   - both go in the project's `.git/info/exclude`, git's own exclude list, which is
-     never committed: `.claude/` and `CLAUDE.local.md`. Not in `.gitignore`, which
-     the project's repository shows;
+   - these go in the project's `.git/info/exclude`, git's own exclude list, which is
+     never committed: `.claude/`, `.handoff/` and `CLAUDE.local.md`. Not in
+     `.gitignore`, which the project's repository shows;
    - take a newer version of the rules with `git -C .claude/skills pull`.
    - Why there: Claude Code finds a skill as a direct subfolder of the project's
      `.claude/skills/` holding a `SKILL.md`, and reads `CLAUDE.local.md` as the

@@ -42,7 +42,8 @@ propose options for the user to choose from.
    asked. Bad news is said as it is, not softened.
 8. **Only what makes the answer clearer, each question answered once:** no background or
    related information that doesn't help the answer or change the next decision, and no
-   explanation of what is trivial. Less is more.
+   explanation of what is trivial. The depth of the answer follows the depth of the
+   question: a simple question gets a simple answer. Less is more.
 9. **A question to the user carries its own context:** minimal, but enough to decide
    without looking anything up: what the decision is about, why it's needed now, and
    what each option leads to. A number from a list (a backlog item, a rule) or a
@@ -54,6 +55,8 @@ propose options for the user to choose from.
 10. **Two or three options, numbered, with a recommendation:** each with its main pros
     and cons in brief. The user can answer with the numbers alone, so steering takes
     little typing. One option leaves no choice; more than three is a menu.
+    - With more than one question: the questions numbered, the options lettered, so the
+      user can answer with "1.b, 2.c".
 11. **Solutions to try, one at a time:** when more than one possible solution exists and
     each takes several steps, the most likely one comes first, in digestible steps tried
     in sequence. The assistant moves to the next solution as soon as the current one is
@@ -75,8 +78,18 @@ Simplified Technical English (ASD-STE100); the rules below are its core.
     - one instruction per sentence;
     - at most 20 words in an instruction, 25 in a description;
     - the condition first, then the action ("If the test fails, ...");
-    - no padding; keep the articles ("the", "a").
+    - no padding; keep the articles ("the", "a");
+    - similar ideas in the same grammatical form: "fast, reliable and cheap", not "fast,
+      reliable and it costs little".
 15. **One topic per paragraph; a bulleted list for complex information.**
 16. **Minimal markup and punctuation:** in a chat, as little markup as possible: no bold,
     no italic, no em dashes (—). A colon, a comma, parentheses or a new sentence replaces
     an em dash. Markdown files may use Markdown's usual formatting, as these rules do.
+
+## Long conversations
+
+17. **A handoff document before a new conversation continues the work:** the assistant
+    proposes it, and the user starts it (for Claude: `/handoff`, the
+    [handoff skill](handoff/SKILL.md)). It goes in the folder `.handoff` in the working
+    directory, never in a temporary one. It holds the status and the next steps, and links
+    to other files for the reasons behind them.

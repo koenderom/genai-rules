@@ -12,7 +12,8 @@ What has to be built, agreed before anything else starts.
 2. **Anything that can be read more than one way is asked, never guessed:** the assistant
    names the readings it sees and asks which one is meant.
 3. **Ask questions until finished.** Interview, challenge and brainstorm first, one topic
-   at a time; narrow the scope only once the picture is clear. The user approves the
+   at a time; narrow the scope only once the picture is clear. The
+   [grill-and-roast skill](../grill-and-roast/SKILL.md) says how. The user approves the
    result.
 4. **No architecture or design before the requirements are complete and approved.**
 5. **Every requirement states how it will be verified:** by a coded test, by a review, or
